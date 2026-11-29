@@ -80,8 +80,11 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [41]",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [37]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
+                "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [44]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [46]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -92,8 +95,11 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [41]",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [37]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
+                "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [44]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [46]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -184,41 +190,112 @@
             }
         },
         {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [41]",
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [37]",
             "type": "vless",
-            "server": "104.21.61.123",
+            "server": "87.58.203.4",
             "server_port": 8443,
-            "uuid": "cbfdab46-e183-4cc3-bab9-df954c8c601e",
-            "flow": "",
+            "uuid": "91c1a221-05b2-4dd5-b5ab-d9793f8a7a6b",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "cdn.memetics.ir",
+                "server_name": "nl8.zelviroi.org",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/vless-ws",
-                "headers": {
-                    "Host": "cdn.memetics.ir"
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8",
+                    "short_id": "7da3ba09a037e956"
                 }
             }
         },
         {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [52]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
             "type": "vless",
-            "server": "104.21.62.113",
+            "server": "94.156.122.124",
             "server_port": 8443,
-            "uuid": "cbfdab46-e183-4cc3-bab9-df954c8c601e",
+            "uuid": "a23ac1b5-6644-4140-901f-bb5b2d509578",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.google.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "qq"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "m8NlVgma3zCfxdXIzMreVvi_O4c2-lZqPh_9UHOsM1I",
+                    "short_id": "e9f4f534fd"
+                }
+            }
+        },
+        {
+            "tag": "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [44]",
+            "type": "vless",
+            "server": "216.86.70.175",
+            "server_port": 443,
+            "uuid": "d31cd4d8-af02-4989-8395-89482bd835fb",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "smotret.tv",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "KQASJC-erEvv8cgBbvJRMfHq0Z0TApsQUNtdSwl0YQY",
+                    "short_id": "8f3e9c4b1a8d6e21"
+                }
+            },
+            "transport": {
+                "type": "grpc",
+                "service_name": "grpc-service"
+            }
+        },
+        {
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [46]",
+            "type": "vless",
+            "server": "85.10.147.85",
+            "server_port": 443,
+            "uuid": "159f66ab-622a-4760-9b41-3e4b6be8736f",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "vk.ru",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA",
+                    "short_id": "7c41e6ab7c162a95"
+                }
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
+            "type": "vless",
+            "server": "18.64.16.26",
+            "server_port": 443,
+            "uuid": "c24cfe3a-e0f2-4138-b525-54615417df26",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "cdn.memegift.ir",
+                "server_name": "d38jfrf4cbzjhw.cloudfront.net",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -227,9 +304,9 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/vless-ws",
+                "path": "/wss?ed=2048",
                 "headers": {
-                    "Host": "cdn.memegift.ir"
+                    "Host": "d38jfrf4cbzjhw.cloudfront.net"
                 }
             }
         }

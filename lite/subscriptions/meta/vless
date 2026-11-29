@@ -23,9 +23,9 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"panel.jeprost.ir","port":443,"uuid":"b294d626-139a-4094-b034-293a4e38ae83","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","reality-opts":{"public-key":"OxB8GilVtbKilKbaux4Ps04HYtRBHPUHHVaomrQjECg","short-id":"0ef886b5e078"}}
-  - {"name":"🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"panel.jeprost.ir","port":443,"uuid":"d8c4241c-7428-46f9-a3d9-38cf6dd22b76","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","reality-opts":{"public-key":"OxB8GilVtbKilKbaux4Ps04HYtRBHPUHHVaomrQjECg","short-id":"3816"}}
-  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [52]","type":"vless","server":"104.21.62.113","port":8443,"uuid":"cbfdab46-e183-4cc3-bab9-df954c8c601e","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"cdn.memegift.ir","ws-opts":{"path":"/vless-ws","headers":{"Host":"cdn.memegift.ir"}}}
+  - {"name":"🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]","type":"vless","server":"ne2.zovpn.pro","port":443,"uuid":"f87c8862-6937-44b7-8ce2-13052c9d9b61","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"ne2.zovpn.pro","reality-opts":{"public-key":"ucleuGPWvBGG_8cIjDdymbz6IBpFb052qfITM9EXA3k","short-id":"4be3b5e3"}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"static.104.7.18.78.clients.your-server.de","port":8443,"uuid":"82bc1c4a-a2ab-411b-8751-edb15566f3bc","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"static.122.183.105.178.clients.your-server.de","flow":"xtls-rprx-vision"}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"18.64.16.26","port":443,"uuid":"c24cfe3a-e0f2-4138-b525-54615417df26","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"d38jfrf4cbzjhw.cloudfront.net","ws-opts":{"path":"/wss?ed=2048","headers":{"Host":"d38jfrf4cbzjhw.cloudfront.net"}}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -39,9 +39,9 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [50]'
-      - '🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [51]'
-      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [52]'
+      - '🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]'
 
   - name: 🌍 Global Media
     type: select

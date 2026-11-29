@@ -1,6 +1,6 @@
 {
     "meta": {
-        "last_updated": "2026-11-29T17:14:14+00:00",
+        "last_updated": "2026-11-29T23:24:18+00:00",
         "author": "itsyebekhe/PSG"
     },
     "sources": {
@@ -10,23 +10,26 @@
         "removed_in_cleanup": 0
     },
     "configs": {
-        "total_extracted_raw": 52,
+        "total_extracted_raw": 51,
         "total_valid_processed": 40,
         "breakdown_by_protocol": {
-            "vless": 40
+            "vless": 38,
+            "trojan": 2
         }
     },
     "outputs": {
         "main_aggregate_size": 15,
-        "location_files_created": 3,
+        "location_files_created": 5,
         "channel_files_created": 1,
         "country_distribution": {
-            "FR": 18,
-            "DE": 10,
-            "NL": 6,
-            "PL": 2,
+            "DE": 20,
+            "NL": 8,
+            "FR": 3,
+            "CF": 3,
+            "GB": 2,
             "US": 2,
-            "CF": 2
+            "FI": 1,
+            "PL": 1
         }
     }
 }

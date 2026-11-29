@@ -80,7 +80,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -91,7 +91,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -182,16 +182,16 @@
             }
         },
         {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [52]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
             "type": "vless",
-            "server": "104.21.62.113",
-            "server_port": 8443,
-            "uuid": "cbfdab46-e183-4cc3-bab9-df954c8c601e",
+            "server": "18.64.16.26",
+            "server_port": 443,
+            "uuid": "c24cfe3a-e0f2-4138-b525-54615417df26",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "cdn.memegift.ir",
+                "server_name": "d38jfrf4cbzjhw.cloudfront.net",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -200,9 +200,9 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/vless-ws",
+                "path": "/wss?ed=2048",
                 "headers": {
-                    "Host": "cdn.memegift.ir"
+                    "Host": "d38jfrf4cbzjhw.cloudfront.net"
                 }
             }
         }

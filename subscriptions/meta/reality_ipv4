@@ -1,0 +1,89 @@
+mixed-port: 7890
+allow-lan: true
+log-level: info
+external-controller: 0.0.0.0:9090
+
+dns:
+  enabled: true
+  listen: 0.0.0.0:1053
+  ipv6: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  nameserver:
+    - https://doh.pub/dns-query
+    - https://dns.alidns.com/dns-query
+  fake-ip-filter:
+    - '*.lan'
+    - '*.local'
+    - '*.msftconnecttest.com'
+    - '*.msftncsi.com'
+    - '+.pool.ntp.org'
+
+proxies: 
+  - {"name":"🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [37]","type":"vless","server":"87.58.203.4","port":8443,"uuid":"91c1a221-05b2-4dd5-b5ab-d9793f8a7a6b","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"nl8.zelviroi.org","flow":"xtls-rprx-vision","reality-opts":{"public-key":"FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8","short-id":"7da3ba09a037e956"}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]","type":"vless","server":"94.156.122.124","port":8443,"uuid":"a23ac1b5-6644-4140-901f-bb5b2d509578","tls":true,"network":"tcp","client-fingerprint":"qq","udp":true,"servername":"www.google.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"m8NlVgma3zCfxdXIzMreVvi_O4c2-lZqPh_9UHOsM1I","short-id":"e9f4f534fd"}}
+  - {"name":"🇺🇸 US | 🔒 VLESS | @NamiraConfigs [44]","type":"vless","server":"216.86.70.175","port":443,"uuid":"d31cd4d8-af02-4989-8395-89482bd835fb","tls":true,"network":"grpc","client-fingerprint":"firefox","udp":true,"servername":"smotret.tv","grpc-opts":{"grpc-service-name":"grpc-service"},"reality-opts":{"public-key":"KQASJC-erEvv8cgBbvJRMfHq0Z0TApsQUNtdSwl0YQY","short-id":"8f3e9c4b1a8d6e21"}}
+  - {"name":"🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [46]","type":"vless","server":"85.10.147.85","port":443,"uuid":"159f66ab-622a-4760-9b41-3e4b6be8736f","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"vk.ru","flow":"xtls-rprx-vision","reality-opts":{"public-key":"0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA","short-id":"7c41e6ab7c162a95"}}
+
+proxy-groups:
+  - name: 🚀 Proxy
+    type: select
+    proxies:
+      - ♻️ Auto
+      - 🎯 Direct
+
+  - name: ♻️ Auto
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    proxies: 
+      - '🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [37]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]'
+      - '🇺🇸 US | 🔒 VLESS | @NamiraConfigs [44]'
+      - '🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [46]'
+
+  - name: 🌍 Global Media
+    type: select
+    proxies:
+      - 🚀 Proxy
+      - ♻️ Auto
+      - 🎯 Direct
+
+  - name: 🎯 Direct
+    type: select
+    proxies:
+      - DIRECT
+
+  - name: 🛑 Ad Block
+    type: select
+    proxies:
+      - REJECT
+      - DIRECT
+
+  - name: 🐟 Fallback
+    type: select
+    proxies:
+      - 🚀 Proxy
+      - 🎯 Direct
+
+rules:
+  - DOMAIN-KEYWORD,adservice,🛑 Ad Block
+  - DOMAIN-SUFFIX,googlesyndication.com,🛑 Ad Block
+  - DOMAIN-SUFFIX,netflix.com,🌍 Global Media
+  - DOMAIN-SUFFIX,nflxvideo.net,🌍 Global Media
+  - DOMAIN-SUFFIX,disneyplus.com,🌍 Global Media
+  - DOMAIN-KEYWORD,youtube,🌍 Global Media
+  - DOMAIN-SUFFIX,t.me,🚀 Proxy
+  - DOMAIN-SUFFIX,telegram.org,🚀 Proxy
+  - DOMAIN-SUFFIX,openai.com,🚀 Proxy
+  - DOMAIN-SUFFIX,lan,🎯 Direct
+  - DOMAIN-SUFFIX,local,🎯 Direct
+  - IP-CIDR,127.0.0.0/8,🎯 Direct,no-resolve
+  - IP-CIDR,192.168.0.0/16,🎯 Direct,no-resolve
+  - IP-CIDR,10.0.0.0/8,🎯 Direct,no-resolve
+  - IP-CIDR,172.16.0.0/12,🎯 Direct,no-resolve
+  - GEOIP,IR,🎯 Direct
+  - MATCH,🐟 Fallback

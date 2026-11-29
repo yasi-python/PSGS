@@ -92,8 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [50]",
-                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -104,8 +104,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [50]",
-                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -192,16 +192,16 @@
             }
         },
         {
-            "tag": "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [50]",
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]",
             "type": "vless",
-            "server": "panel.jeprost.ir",
+            "server": "ne2.zovpn.pro",
             "server_port": 443,
-            "uuid": "b294d626-139a-4094-b034-293a4e38ae83",
+            "uuid": "f87c8862-6937-44b7-8ce2-13052c9d9b61",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "ne2.zovpn.pro",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -209,31 +209,26 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "OxB8GilVtbKilKbaux4Ps04HYtRBHPUHHVaomrQjECg",
-                    "short_id": "0ef886b5e078"
+                    "public_key": "ucleuGPWvBGG_8cIjDdymbz6IBpFb052qfITM9EXA3k",
+                    "short_id": "4be3b5e3"
                 }
             }
         },
         {
-            "tag": "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [51]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]",
             "type": "vless",
-            "server": "panel.jeprost.ir",
-            "server_port": 443,
-            "uuid": "d8c4241c-7428-46f9-a3d9-38cf6dd22b76",
+            "server": "static.104.7.18.78.clients.your-server.de",
+            "server_port": 8443,
+            "uuid": "82bc1c4a-a2ab-411b-8751-edb15566f3bc",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "static.122.183.105.178.clients.your-server.de",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "OxB8GilVtbKilKbaux4Ps04HYtRBHPUHHVaomrQjECg",
-                    "short_id": "3816"
                 }
             }
         }
