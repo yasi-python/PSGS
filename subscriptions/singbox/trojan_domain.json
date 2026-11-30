@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgWEhUVFBfRE9NQUlO
+//profile-title: base64:UFNHIHwgVFJPSkFOX0RPTUFJTg==
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -92,7 +92,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]",
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [50]",
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +105,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]",
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [50]",
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,27 +194,25 @@
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]",
-            "type": "vless",
-            "server": "ne2.zovpn.pro",
-            "server_port": 443,
-            "uuid": "f87c8862-6937-44b7-8ce2-13052c9d9b61",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "ne2.zovpn.pro",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "ucleuGPWvBGG_8cIjDdymbz6IBpFb052qfITM9EXA3k",
-                    "short_id": "4be3b5e3"
-                }
-            }
+            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]",
+            "type": "trojan",
+            "server": "panel.jeprost.ir",
+            "server_port": 2097,
+            "password": "1481c585676d4fc8ad0bc9aca8a814b9"
+        },
+        {
+            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [50]",
+            "type": "trojan",
+            "server": "panel.jeprost.ir",
+            "server_port": 2097,
+            "password": "6030492318da43d298725a2969513047"
+        },
+        {
+            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]",
+            "type": "trojan",
+            "server": "panel.jeprost.ir",
+            "server_port": 2097,
+            "password": "b9f408606ce348dc99faebbeb6dec006"
         }
     ],
     "route": {

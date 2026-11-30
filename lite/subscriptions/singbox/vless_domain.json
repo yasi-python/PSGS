@@ -92,8 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [54]",
+                "🇮🇷 IR | 🔓 VLESS | @NamiraConfigs [55]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -104,8 +104,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [54]",
+                "🇮🇷 IR | 🔓 VLESS | @NamiraConfigs [55]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -192,43 +192,27 @@
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]",
+            "tag": "🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [54]",
             "type": "vless",
-            "server": "ne2.zovpn.pro",
-            "server_port": 443,
-            "uuid": "f87c8862-6937-44b7-8ce2-13052c9d9b61",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "ne2.zovpn.pro",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "ucleuGPWvBGG_8cIjDdymbz6IBpFb052qfITM9EXA3k",
-                    "short_id": "4be3b5e3"
-                }
-            }
+            "server": "ALSU.Deev-Guard.ir",
+            "server_port": 10633,
+            "uuid": "d1ec39e3-ad7b-4b65-9f65-813696f9a04e",
+            "flow": "",
+            "packet_encoding": "xudp"
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]",
+            "tag": "🇮🇷 IR | 🔓 VLESS | @NamiraConfigs [55]",
             "type": "vless",
-            "server": "static.104.7.18.78.clients.your-server.de",
-            "server_port": 8443,
-            "uuid": "82bc1c4a-a2ab-411b-8751-edb15566f3bc",
-            "flow": "xtls-rprx-vision",
+            "server": "arvancloud.ir",
+            "server_port": 2095,
+            "uuid": "439e977f-034d-4def-ac10-6c00b6501b40",
+            "flow": "",
             "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "static.122.183.105.178.clients.your-server.de",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
+            "transport": {
+                "type": "ws",
+                "path": "/",
+                "headers": {
+                    "Host": "arvancloud.ir"
                 }
             }
         }

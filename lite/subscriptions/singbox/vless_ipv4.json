@@ -92,7 +92,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [56]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +103,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [56]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,27 +190,25 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [56]",
             "type": "vless",
-            "server": "18.64.16.26",
+            "server": "213.183.61.3",
             "server_port": 443,
-            "uuid": "c24cfe3a-e0f2-4138-b525-54615417df26",
-            "flow": "",
+            "uuid": "5c9c01b2-91dd-44d9-90de-318e9c94308d",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "d38jfrf4cbzjhw.cloudfront.net",
+                "server_name": "addons.mozilla.org",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/wss?ed=2048",
-                "headers": {
-                    "Host": "d38jfrf4cbzjhw.cloudfront.net"
+                    "fingerprint": "edge"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "fRlMN6pm9Lh15w9jRZAmTWlScyx2bzTDu00D8UFKUio",
+                    "short_id": "ba4f3f60"
                 }
             }
         }

@@ -23,10 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [37]","type":"vless","server":"87.58.203.4","port":8443,"uuid":"91c1a221-05b2-4dd5-b5ab-d9793f8a7a6b","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"nl8.zelviroi.org","flow":"xtls-rprx-vision","reality-opts":{"public-key":"FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8","short-id":"7da3ba09a037e956"}}
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]","type":"vless","server":"94.156.122.124","port":8443,"uuid":"a23ac1b5-6644-4140-901f-bb5b2d509578","tls":true,"network":"tcp","client-fingerprint":"qq","udp":true,"servername":"www.google.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"m8NlVgma3zCfxdXIzMreVvi_O4c2-lZqPh_9UHOsM1I","short-id":"e9f4f534fd"}}
-  - {"name":"🇺🇸 US | 🔒 VLESS | @NamiraConfigs [44]","type":"vless","server":"216.86.70.175","port":443,"uuid":"d31cd4d8-af02-4989-8395-89482bd835fb","tls":true,"network":"grpc","client-fingerprint":"firefox","udp":true,"servername":"smotret.tv","grpc-opts":{"grpc-service-name":"grpc-service"},"reality-opts":{"public-key":"KQASJC-erEvv8cgBbvJRMfHq0Z0TApsQUNtdSwl0YQY","short-id":"8f3e9c4b1a8d6e21"}}
-  - {"name":"🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [46]","type":"vless","server":"85.10.147.85","port":443,"uuid":"159f66ab-622a-4760-9b41-3e4b6be8736f","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"vk.ru","flow":"xtls-rprx-vision","reality-opts":{"public-key":"0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA","short-id":"7c41e6ab7c162a95"}}
+  - {"name":"🇨🇿 CZ | 🔒 VLESS | @NamiraConfigs [46]","type":"vless","server":"45.151.180.220","port":443,"uuid":"cb7db6d3-406a-474a-be01-01671db33383","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"pmt3gyrtt.edge-pop.site","flow":"xtls-rprx-vision","reality-opts":{"public-key":"fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA","short-id":"6ba85179e30d4fc2"}}
+  - {"name":"🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [56]","type":"vless","server":"213.183.61.3","port":443,"uuid":"5c9c01b2-91dd-44d9-90de-318e9c94308d","tls":true,"network":"tcp","client-fingerprint":"edge","udp":true,"servername":"addons.mozilla.org","flow":"xtls-rprx-vision","reality-opts":{"public-key":"fRlMN6pm9Lh15w9jRZAmTWlScyx2bzTDu00D8UFKUio","short-id":"ba4f3f60"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -40,10 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [37]'
-      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]'
-      - '🇺🇸 US | 🔒 VLESS | @NamiraConfigs [44]'
-      - '🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [46]'
+      - '🇨🇿 CZ | 🔒 VLESS | @NamiraConfigs [46]'
+      - '🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [56]'
 
   - name: 🌍 Global Media
     type: select
