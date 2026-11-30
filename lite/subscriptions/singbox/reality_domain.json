@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgUkVBTElUWV9JUFY0
+//profile-title: base64:UFNHIHwgUkVBTElUWV9ET01BSU4=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -92,7 +92,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [56]"
+                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +105,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [56]"
+                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,25 +194,71 @@
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [56]",
+            "tag": "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [49]",
             "type": "vless",
-            "server": "213.183.61.3",
-            "server_port": 443,
-            "uuid": "5c9c01b2-91dd-44d9-90de-318e9c94308d",
+            "server": "tpaa.sublinkplas.ir",
+            "server_port": 12190,
+            "uuid": "235e6dcc-68d0-417e-83b3-6bd2dbbb0ba1",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "addons.mozilla.org",
+                "server_name": "delivery.mp.microsoft.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "edge"
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "fRlMN6pm9Lh15w9jRZAmTWlScyx2bzTDu00D8UFKUio",
-                    "short_id": "ba4f3f60"
+                    "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
+                    "short_id": "8101b9ba16eb77c7"
+                }
+            }
+        },
+        {
+            "tag": "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [50]",
+            "type": "vless",
+            "server": "sypqzzw.freeino.ir",
+            "server_port": 443,
+            "uuid": "d7b0e628-046f-0001-9a00-cbd4c372ee95",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.samsung.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "GTLNMh53Uoer5M77_3-uO7VQprIhoUpK8jtf5neq9RM",
+                    "short_id": "3400ee1ac0a65438"
+                }
+            }
+        },
+        {
+            "tag": "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [51]",
+            "type": "vless",
+            "server": "poland.mmdaqaorg.xyz",
+            "server_port": 2052,
+            "uuid": "f8c7f023-a83a-477d-8370-bc1fe1028cf1",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "microsoft.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "4sRhxjIQidAwf3o25JROTc47G4NIrrLXyRsCxdPsYl0",
+                    "short_id": "8d1501"
                 }
             }
         }
