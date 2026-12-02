@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgWEhUVFA=
+//profile-title: base64:UFNHIHwgVkxFU1NfRE9NQUlO
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -92,7 +92,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&host=www.marktplaats.nl&type=xhttp&sni=www.marktplaats.nl&sid=1940e849#🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +103,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&host=www.marktplaats.nl&type=xhttp&sni=www.marktplaats.nl&sid=1940e849#🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,13 +190,27 @@
             }
         },
         {
-            "tag": "Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=reality&pbk=dwm3txTXqVMMtuDHn1ayfHkFpcqgeyuw0x-oh4F_q3E&host=www.marktplaats.nl&type=xhttp&sni=www.marktplaats.nl&sid=1940e849#🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]",
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [49]",
             "type": "vless",
-            "server": "37.16.74.45",
-            "server_port": 8443,
-            "uuid": "b58564f3-bcc4-4af9-8a47-7ad8039cba93",
-            "flow": "",
-            "packet_encoding": "xudp"
+            "server": "data4.inboxlv.app",
+            "server_port": 443,
+            "uuid": "e3b4183a-a631-4afa-ba34-e092ed662b6c",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "data4.inboxlv.app",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM",
+                    "short_id": ""
+                }
+            }
         }
     ],
     "route": {
