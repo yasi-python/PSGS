@@ -92,7 +92,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇸🇨 SC | 🔒 VLESS | @NamiraConfigs [42]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [41]",
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [43]",
+                "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [52]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +105,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇸🇨 SC | 🔒 VLESS | @NamiraConfigs [42]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [41]",
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [43]",
+                "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [52]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,20 +194,66 @@
             }
         },
         {
-            "tag": "🇸🇨 SC | 🔒 VLESS | @NamiraConfigs [42]",
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [41]",
             "type": "vless",
-            "server": "196.240.5.19",
+            "server": "72.57.78.170",
             "server_port": 443,
-            "uuid": "2f5905da-c72a-437e-833b-39d21d0b153a",
+            "uuid": "30371d35-af2a-4ed4-a7c7-d45a03a37a4d",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.samsung.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y",
+                    "short_id": "fced7dc1d1f38b1e"
+                }
+            }
+        },
+        {
+            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [43]",
+            "type": "vless",
+            "server": "demsnp.welnax.ir",
+            "server_port": 2087,
+            "uuid": "cf333cda-0935-5b11-3b59-2617f7f59afd",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "2f5905da.ferrin.uk",
+                "server_name": "demsnp.welnax.ir",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
+                }
+            }
+        },
+        {
+            "tag": "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [52]",
+            "type": "vless",
+            "server": "coughed-gongs.freevideochats.org",
+            "server_port": 443,
+            "uuid": "1afb3cdb-046a-42f4-8996-530803920125",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "worldoftanks.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
+                    "short_id": ""
                 }
             }
         }
