@@ -92,9 +92,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [37]",
-                "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [43]",
-                "🇸🇨 SC | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [39]",
+                "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [41]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -105,9 +105,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [37]",
-                "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [43]",
-                "🇸🇨 SC | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [39]",
+                "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [41]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -194,56 +194,71 @@
             }
         },
         {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [37]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [39]",
             "type": "vless",
-            "server": "cdn-411225.poiskfilma.org",
-            "server_port": 443,
-            "uuid": "ab92c3c2-8ffa-4818-a54b-d901b00e348b",
-            "flow": "",
+            "server": "panel.jorvexo.ir",
+            "server_port": 1152,
+            "uuid": "9f74d4d9-dc57-4853-894f-c84626b62978",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "cdn-411225.poiskfilma.org",
+                "server_name": "in.tradingview.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE",
+                    "short_id": "ead6bdba606219a2"
                 }
             }
         },
         {
-            "tag": "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [43]",
+            "tag": "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [41]",
             "type": "vless",
-            "server": "107.150.93.52",
+            "server": "homestead-walloping.sports-streams.org",
             "server_port": 443,
-            "uuid": "30b206c7-d2b5-4ba7-acf6-5e09b67fc602",
-            "flow": "",
+            "uuid": "bf7201b3-b159-4d9d-b519-6078a1c6f2f1",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "30b206c7.ferrin.uk",
+                "server_name": "www.gr-cdn.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
+                    "short_id": ""
                 }
             }
         },
         {
-            "tag": "🇸🇨 SC | 🔒 VLESS | @NamiraConfigs [49]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
             "type": "vless",
-            "server": "196.240.6.116",
-            "server_port": 443,
-            "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
-            "flow": "",
+            "server": "panel.jorvexo.ir",
+            "server_port": 1152,
+            "uuid": "ab00bd74-815f-4199-96aa-8e726317d77f",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "f961f022.ferrin.uk",
+                "server_name": "in.tradingview.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE",
+                    "short_id": "ead6bdba606219a2"
                 }
             }
         }
