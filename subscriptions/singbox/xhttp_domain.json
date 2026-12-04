@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgVFJPSkFO
+//profile-title: base64:UFNHIHwgWEhUVFBfRE9NQUlO
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -92,9 +92,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [44]",
-                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [49]",
-                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [50]"
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [37]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -105,9 +103,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [44]",
-                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [49]",
-                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [50]"
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [37]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -194,25 +190,22 @@
             }
         },
         {
-            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [44]",
-            "type": "trojan",
-            "server": "panel.jeprost.ir",
-            "server_port": 2097,
-            "password": "3471acd3b7c04c36918a9764bc4a5a56"
-        },
-        {
-            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [49]",
-            "type": "trojan",
-            "server": "panel.jeprost.ir",
-            "server_port": 2097,
-            "password": "1530d7e446004d69bcfceb70bd9c7c92"
-        },
-        {
-            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [50]",
-            "type": "trojan",
-            "server": "panel.jeprost.ir",
-            "server_port": 2097,
-            "password": "fca88974aacc4470aef71d9776c647ac"
+            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [37]",
+            "type": "vless",
+            "server": "cdn-411225.poiskfilma.org",
+            "server_port": 443,
+            "uuid": "ab92c3c2-8ffa-4818-a54b-d901b00e348b",
+            "flow": "",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "cdn-411225.poiskfilma.org",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            }
         }
     ],
     "route": {
