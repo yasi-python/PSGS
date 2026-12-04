@@ -80,9 +80,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [41]",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [43]",
-                "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [40]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -93,9 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [41]",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [43]",
-                "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [40]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -186,57 +184,16 @@
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [41]",
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [40]",
             "type": "vless",
-            "server": "72.57.78.170",
-            "server_port": 443,
-            "uuid": "30371d35-af2a-4ed4-a7c7-d45a03a37a4d",
+            "server": "148.135.208.244",
+            "server_port": 2054,
+            "uuid": "adc1bb9f-9685-49f9-9d21-9607268a2bf9",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.samsung.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y",
-                    "short_id": "fced7dc1d1f38b1e"
-                }
-            }
-        },
-        {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [43]",
-            "type": "vless",
-            "server": "demsnp.welnax.ir",
-            "server_port": 2087,
-            "uuid": "cf333cda-0935-5b11-3b59-2617f7f59afd",
-            "flow": "",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "demsnp.welnax.ir",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            }
-        },
-        {
-            "tag": "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [52]",
-            "type": "vless",
-            "server": "coughed-gongs.freevideochats.org",
-            "server_port": 443,
-            "uuid": "1afb3cdb-046a-42f4-8996-530803920125",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "worldoftanks.com",
+                "server_name": "golubka-kzn.ru",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -244,8 +201,31 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
-                    "short_id": ""
+                    "public_key": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
+                    "short_id": "a8a92bcc6870ff9d"
+                }
+            }
+        },
+        {
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [51]",
+            "type": "vless",
+            "server": "31.77.9.90",
+            "server_port": 443,
+            "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "lesson134.schoolpizorbz.xyz",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": null
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "jsP0g9RSeZmiSu7u9uIJ2D8RLi0yAzz8AlZNte9SOkk",
+                    "short_id": "d115b28714b7f1c6"
                 }
             }
         }
