@@ -92,8 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
+                "🇨🇿 CZ | 🔒 VLESS | @NamiraConfigs [48]",
+                "🇧🇬 BG | 🔒 VLESS | @NamiraConfigs [49]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -104,8 +104,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
+                "🇨🇿 CZ | 🔒 VLESS | @NamiraConfigs [48]",
+                "🇧🇬 BG | 🔒 VLESS | @NamiraConfigs [49]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -192,45 +192,43 @@
             }
         },
         {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
+            "tag": "🇨🇿 CZ | 🔒 VLESS | @NamiraConfigs [48]",
             "type": "vless",
-            "server": "104.19.230.21",
+            "server": "185.250.72.155",
             "server_port": 443,
-            "uuid": "a25e0e1d-a6ee-41a7-89d6-5dda0e9a6c49",
+            "uuid": "432f1f11-002f-4eb2-ba07-0ae313e4a2fd",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "worker3.libagom721.workers.dev",
+                "server_name": "trky-orng-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/",
-                "headers": {
-                    "Host": "worker3.libagom721.workers.dev"
                 }
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]",
+            "tag": "🇧🇬 BG | 🔒 VLESS | @NamiraConfigs [49]",
             "type": "vless",
-            "server": "vme.kandochii.ir",
-            "server_port": 11899,
-            "uuid": "e7f97a40-74eb-418e-8410-41baf0a2ca1d",
+            "server": "p11real1.greewebservices.ir",
+            "server_port": 1020,
+            "uuid": "ac2cd4f1-769a-4702-a1ea-e102541519d2",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "vme.kandochii.ir",
+                "server_name": "play.googleapis.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "xwbp4EcOtus1W5Au4XCJJbCl9jCb4DwGgYQYEwUDqTY",
+                    "short_id": "354e34396eaa89ab"
                 }
             }
         }
