@@ -80,9 +80,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [52]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -93,9 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [52]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -186,39 +184,16 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [52]",
             "type": "vless",
-            "server": "5e20f9103865.xirzema.ir",
-            "server_port": 3081,
-            "uuid": "8fc082ef-787a-4413-9052-35f69f40a325",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "connect.microsoft.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "CjdcfnYSPCOb9mxMIUtsaZ2BUeIYGkaReY_QI95D-1k",
-                    "short_id": "18a7a405d1ea5ecc"
-                }
-            }
-        },
-        {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
-            "type": "vless",
-            "server": "pub.plumstatic.com",
-            "server_port": 443,
-            "uuid": "c9c0a897-3a9a-461d-9185-50654ed88180",
+            "server": "89.105.208.118",
+            "server_port": 2083,
+            "uuid": "1a6063be-dacc-484b-aa0f-42e91e3df5bd",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "pub.plumstatic.com",
+                "server_name": "onecloudstream.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -227,32 +202,27 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/ws",
+                "path": "/vless-ws",
                 "headers": {
-                    "Host": "pub.plumstatic.com"
+                    "Host": "onecloudstream.com"
                 }
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [52]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]",
             "type": "vless",
-            "server": "9.247.54.228",
-            "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+            "server": "static.152.3.18.78.clients.your-server.de",
+            "server_port": 8443,
+            "uuid": "c8cfbab2-e77c-4786-8a11-0ecb99e5a52d",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "fc82dfx.nl8.h1clayd.click",
+                "server_name": "static.159.132.31.2.clients.your-server.de",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": null
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw",
-                    "short_id": "7b2b1a14a6e0630d"
+                    "fingerprint": "chrome"
                 }
             }
         }

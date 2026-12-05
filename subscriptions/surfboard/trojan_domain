@@ -1,0 +1,22 @@
+#!MANAGED-CONFIG https://raw.githubusercontent.com/itsyebekhe/PSG/main/subscriptions/surfboard/trojan_domain interval=3600 strict=false
+
+[General]
+loglevel = notify
+skip-proxy = 127.0.0.1, 192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, 100.64.0.0/10, localhost, *.local
+ipv6 = true
+dns-server = system, 223.5.5.5
+enhanced-mode-by-rule = true
+
+[Proxy]
+DIRECT = direct
+🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [44] = trojan, panel.jeprost.ir, 2097, password = 250c37c22b5647f5a2b3f6d9709f93b7, skip-cert-verify = false
+🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51] = trojan, panel.jeprost.ir, 2097, password = 02c250244baa4ca08bbc1d5616a28f89, skip-cert-verify = false
+
+[Proxy Group]
+PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [44], 🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]
+PSG-AUTO = url-test, 🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [44], 🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]
+PSG-FALLBACK = fallback, 🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [44], 🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]
+
+[Rule]
+GEOIP,IR,DIRECT
+FINAL,PSG-MANUAL

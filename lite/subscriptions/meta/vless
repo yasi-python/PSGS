@@ -23,9 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"5e20f9103865.xirzema.ir","port":3081,"uuid":"8fc082ef-787a-4413-9052-35f69f40a325","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"connect.microsoft.com","reality-opts":{"public-key":"CjdcfnYSPCOb9mxMIUtsaZ2BUeIYGkaReY_QI95D-1k","short-id":"18a7a405d1ea5ecc"}}
-  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"pub.plumstatic.com","port":443,"uuid":"c9c0a897-3a9a-461d-9185-50654ed88180","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"pub.plumstatic.com","ws-opts":{"path":"/ws","headers":{"Host":"pub.plumstatic.com"}}}
-  - {"name":"🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [52]","type":"vless","server":"9.247.54.228","port":443,"uuid":"cda0862a-0f87-4be9-8ed8-1d0c9e382839","tls":true,"network":"xhttp","client-fingerprint":null,"udp":true,"servername":"fc82dfx.nl8.h1clayd.click","reality-opts":{"public-key":"dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw","short-id":"7b2b1a14a6e0630d"}}
+  - {"name":"🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [52]","type":"vless","server":"89.105.208.118","port":2083,"uuid":"1a6063be-dacc-484b-aa0f-42e91e3df5bd","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"onecloudstream.com","ws-opts":{"path":"/vless-ws","headers":{"Host":"89.105.208.118"}}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]","type":"vless","server":"static.152.3.18.78.clients.your-server.de","port":8443,"uuid":"c8cfbab2-e77c-4786-8a11-0ecb99e5a52d","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"static.159.132.31.2.clients.your-server.de","flow":"xtls-rprx-vision"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -39,9 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]'
-      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [51]'
       - '🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [52]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]'
 
   - name: 🌍 Global Media
     type: select

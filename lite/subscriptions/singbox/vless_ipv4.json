@@ -192,23 +192,25 @@
         {
             "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [52]",
             "type": "vless",
-            "server": "9.247.54.228",
-            "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-            "flow": "xtls-rprx-vision",
+            "server": "89.105.208.118",
+            "server_port": 2083,
+            "uuid": "1a6063be-dacc-484b-aa0f-42e91e3df5bd",
+            "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "fc82dfx.nl8.h1clayd.click",
+                "server_name": "onecloudstream.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": null
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw",
-                    "short_id": "7b2b1a14a6e0630d"
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/vless-ws",
+                "headers": {
+                    "Host": "onecloudstream.com"
                 }
             }
         }
