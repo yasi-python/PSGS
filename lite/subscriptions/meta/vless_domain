@@ -23,7 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇧🇬 BG | 🔒 VLESS | @NamiraConfigs [49]","type":"vless","server":"p11real1.greewebservices.ir","port":1020,"uuid":"ac2cd4f1-769a-4702-a1ea-e102541519d2","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"play.googleapis.com","reality-opts":{"public-key":"xwbp4EcOtus1W5Au4XCJJbCl9jCb4DwGgYQYEwUDqTY","short-id":"354e34396eaa89ab"}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"5e20f9103865.xirzema.ir","port":3081,"uuid":"8fc082ef-787a-4413-9052-35f69f40a325","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"connect.microsoft.com","reality-opts":{"public-key":"CjdcfnYSPCOb9mxMIUtsaZ2BUeIYGkaReY_QI95D-1k","short-id":"18a7a405d1ea5ecc"}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"pub.plumstatic.com","port":443,"uuid":"c9c0a897-3a9a-461d-9185-50654ed88180","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"pub.plumstatic.com","ws-opts":{"path":"/ws","headers":{"Host":"pub.plumstatic.com"}}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇧🇬 BG | 🔒 VLESS | @NamiraConfigs [49]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [51]'
 
   - name: 🌍 Global Media
     type: select
