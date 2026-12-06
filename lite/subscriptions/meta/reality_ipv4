@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]","type":"trojan","server":"panel.jeprost.ir","port":2097,"password":"02c250244baa4ca08bbc1d5616a28f89","skip-cert-verify":false}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"46.247.108.108","port":443,"uuid":"e5827b6d-aa77-4ab8-a670-24193cfd1ec5","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"graff.cosmograff.com","reality-opts":{"public-key":"K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]'
 
   - name: 🌍 Global Media
     type: select

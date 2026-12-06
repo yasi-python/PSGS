@@ -92,6 +92,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
+                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [52]",
                 "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "proxy",
@@ -103,6 +104,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
+                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [52]",
                 "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "auto",
@@ -190,20 +192,48 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]",
+            "tag": "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [52]",
             "type": "vless",
-            "server": "static.152.3.18.78.clients.your-server.de",
-            "server_port": 8443,
-            "uuid": "c8cfbab2-e77c-4786-8a11-0ecb99e5a52d",
+            "server": "frq.sublinkplas.ir",
+            "server_port": 12190,
+            "uuid": "2156c84b-049e-448d-8391-9d7c51f22aa6",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "static.159.132.31.2.clients.your-server.de",
+                "server_name": "delivery.mp.microsoft.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
+                    "short_id": "aa74a7a98e86f2ed"
+                }
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]",
+            "type": "vless",
+            "server": "grq2.sublinkplas.ir",
+            "server_port": 64361,
+            "uuid": "8f4074f1-8c25-4c64-a65f-8b4bf99d1c1e",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "play.google.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
+                    "short_id": "3e5cba1bd6eb6221"
                 }
             }
         }
