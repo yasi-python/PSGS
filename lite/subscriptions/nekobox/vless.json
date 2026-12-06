@@ -80,9 +80,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [50]",
-                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [51]",
-                "🚩 CF | 🔓 VLESS | @NamiraConfigs [52]"
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [51]",
+                "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [52]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -93,9 +93,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [50]",
-                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [51]",
-                "🚩 CF | 🔓 VLESS | @NamiraConfigs [52]"
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [51]",
+                "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [52]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -186,16 +186,41 @@
             }
         },
         {
-            "tag": "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [50]",
+            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [50]",
             "type": "vless",
-            "server": "assets.feydooomain.ir",
-            "server_port": 8080,
-            "uuid": "2b8579dd-2144-481d-aa25-df5522b51b74",
+            "server": "188.114.98.0",
+            "server_port": 443,
+            "uuid": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+            "flow": "",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "farsnewsir.pages.dev",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560",
+                "headers": {
+                    "Host": "farsnewsir.pages.dev"
+                }
+            }
+        },
+        {
+            "tag": "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [51]",
+            "type": "vless",
+            "server": "31.207.7.181",
+            "server_port": 8443,
+            "uuid": "55ba7b31-b0eb-4362-9c9b-fc53b0a53fab",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "graphs.4cdn.de",
+                "server_name": "se2.setlocation.top",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -203,40 +228,17 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "8WcbWB0iQzWq-LxSAIczFx1BQnQtNXQYfb1hs3iPS1s",
-                    "short_id": "a5aad528f5974b4f"
+                    "public_key": "lya2dqMRkfYPsewu8xXFBIa9t8bbAcOKbHOcvZekpVw",
+                    "short_id": "8d26268c8aae812c"
                 }
             }
         },
         {
-            "tag": "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [51]",
+            "tag": "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [52]",
             "type": "vless",
-            "server": "assets.feydooomain.ir",
-            "server_port": 8080,
-            "uuid": "2b8579dd-2144-481d-aa25-df5522b51b74",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "graphs.4cdn.de",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "8WcbWB0iQzWq-LxSAIczFx1BQnQtNXQYfb1hs3iPS1s",
-                    "short_id": "a5aad528f5974b4f"
-                }
-            }
-        },
-        {
-            "tag": "🚩 CF | 🔓 VLESS | @NamiraConfigs [52]",
-            "type": "vless",
-            "server": "dev.rivenbrook.com",
-            "server_port": 22,
-            "uuid": "040080b0-dbf1-0005-861f-9f7a794e1976",
+            "server": "tr.subscriptionservice.ir",
+            "server_port": 8443,
+            "uuid": "f9684004-228f-4d1d-a036-c5cc3d9cecf9",
             "flow": "",
             "packet_encoding": "xudp"
         }

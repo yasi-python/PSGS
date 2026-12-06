@@ -23,8 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"assets.feydooomain.ir","port":8080,"uuid":"2b8579dd-2144-481d-aa25-df5522b51b74","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"graphs.4cdn.de","reality-opts":{"public-key":"8WcbWB0iQzWq-LxSAIczFx1BQnQtNXQYfb1hs3iPS1s","short-id":"a5aad528f5974b4f"}}
-  - {"name":"🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"assets.feydooomain.ir","port":8080,"uuid":"2b8579dd-2144-481d-aa25-df5522b51b74","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"graphs.4cdn.de","reality-opts":{"public-key":"8WcbWB0iQzWq-LxSAIczFx1BQnQtNXQYfb1hs3iPS1s","short-id":"a5aad528f5974b4f"}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [45]","type":"vless","server":"de63-node.rumedia-cdn.com","port":8443,"uuid":"fbe22815-0718-4eae-816f-e91c67d15b54","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"media.nordmediacdn.space","flow":"xtls-rprx-vision","reality-opts":{"public-key":"_rOwbGC1kgrot0Fu01zaqcw23eKBPXAuR21ReXsvJAE","short-id":"8f36a52ab3d6aa24"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,8 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [50]'
-      - '🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [51]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [45]'
 
   - name: 🌍 Global Media
     type: select
