@@ -80,7 +80,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -91,7 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -182,25 +184,48 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]",
+            "tag": "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [50]",
             "type": "vless",
-            "server": "46.247.108.108",
-            "server_port": 443,
-            "uuid": "e5827b6d-aa77-4ab8-a670-24193cfd1ec5",
+            "server": "assets.feydooomain.ir",
+            "server_port": 8080,
+            "uuid": "2b8579dd-2144-481d-aa25-df5522b51b74",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "graff.cosmograff.com",
+                "server_name": "graphs.4cdn.de",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ",
-                    "short_id": ""
+                    "public_key": "8WcbWB0iQzWq-LxSAIczFx1BQnQtNXQYfb1hs3iPS1s",
+                    "short_id": "a5aad528f5974b4f"
+                }
+            }
+        },
+        {
+            "tag": "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [51]",
+            "type": "vless",
+            "server": "assets.feydooomain.ir",
+            "server_port": 8080,
+            "uuid": "2b8579dd-2144-481d-aa25-df5522b51b74",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "graphs.4cdn.de",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "8WcbWB0iQzWq-LxSAIczFx1BQnQtNXQYfb1hs3iPS1s",
+                    "short_id": "a5aad528f5974b4f"
                 }
             }
         }
