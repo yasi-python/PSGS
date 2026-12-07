@@ -92,7 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [49]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [40]",
+                "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [41]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +104,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [49]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [40]",
+                "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [41]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,13 +192,45 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [49]",
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [40]",
             "type": "vless",
-            "server": "ssospsll.rovfelo.ir",
-            "server_port": 999,
-            "uuid": "f536315a-16db-445b-ae94-a1f7617f1d6e",
+            "server": "demsn.welnax.ir",
+            "server_port": 2087,
+            "uuid": "1915a834-9e8f-8d6e-04e8-13a2f6acde16",
             "flow": "",
-            "packet_encoding": "xudp"
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "demsn.welnax.ir",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            }
+        },
+        {
+            "tag": "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [41]",
+            "type": "vless",
+            "server": "n4.fernstatic.com",
+            "server_port": 443,
+            "uuid": "ad295072-0049-4981-a9aa-6314c43e87e5",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "n4.fernstatic.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo",
+                    "short_id": "3b1a6acf74e481e7"
+                }
+            }
         }
     ],
     "route": {

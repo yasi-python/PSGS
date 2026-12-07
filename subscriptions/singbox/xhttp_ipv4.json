@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgVFJPSkFO
+//profile-title: base64:UFNHIHwgWEhUVFBfSVBWNA==
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -92,9 +92,10 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 TROJAN | @NamiraConfigs [40]",
-                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]",
-                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [47]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [38]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [42]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [46]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -105,9 +106,10 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 TROJAN | @NamiraConfigs [40]",
-                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]",
-                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [47]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [38]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [42]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [46]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -194,50 +196,96 @@
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 TROJAN | @NamiraConfigs [40]",
-            "type": "trojan",
-            "server": "177.202.92.11",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [38]",
+            "type": "vless",
+            "server": "177.3.213.177",
+            "server_port": 8446,
+            "uuid": "43add026-128a-47d3-a403-b3875b4638db",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "yastatic.net",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "1hJPKCOTjPXm93o2JEeb-dOuFSkCvHj41uKM6yrP32Q",
+                    "short_id": "bcefc042d39188e0"
+                }
+            }
+        },
+        {
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [42]",
+            "type": "vless",
+            "server": "72.57.78.170",
             "server_port": 443,
-            "password": "M8Y-wBehs9poN-tL7BZyjntoarpZWHfW",
+            "uuid": "30371d35-af2a-4ed4-a7c7-d45a03a37a4d",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "nltroja1.cryposikel.ru",
+                "server_name": "www.samsung.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/trojan",
-                "headers": {
-                    "Host": "nltroja1.cryposikel.ru"
+                    "fingerprint": null
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y",
+                    "short_id": "fced7dc1d1f38b1e"
                 }
             }
         },
         {
-            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]",
-            "type": "trojan",
-            "server": "136.176.67.243",
-            "server_port": 8443,
-            "password": "3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV",
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [46]",
+            "type": "vless",
+            "server": "72.57.78.170",
+            "server_port": 443,
+            "uuid": "30371d35-af2a-4ed4-a7c7-d45a03a37a4d",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "fr.pipewer.com",
+                "server_name": "www.samsung.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": null
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y",
+                    "short_id": "fced7dc1d1f38b1e"
                 }
             }
         },
         {
-            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [47]",
-            "type": "trojan",
-            "server": "panel.jeprost.ir",
-            "server_port": 2097,
-            "password": "c66e6d64fb374775a155f29f6c883f7a"
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]",
+            "type": "vless",
+            "server": "153.56.229.45",
+            "server_port": 443,
+            "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "e3b2d8x.ch1.h1clayd.click",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE",
+                    "short_id": "c898929c408fec52"
+                }
+            }
         }
     ],
     "route": {

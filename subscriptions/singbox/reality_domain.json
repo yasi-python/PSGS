@@ -92,8 +92,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [41]",
-                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [39]",
+                "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [41]",
+                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [52]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -104,8 +105,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [41]",
-                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [39]",
+                "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [41]",
+                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [52]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -192,16 +194,16 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [41]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [39]",
             "type": "vless",
-            "server": "st.netbazshop.ir",
-            "server_port": 8080,
-            "uuid": "4b1d3b5b-8396-478c-b231-c679453ec26b",
+            "server": "a5f590g.nl9.hopnode.icu",
+            "server_port": 443,
+            "uuid": "1921f41b-3860-4a73-93c1-2d89e7b44b0b",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "tgju.org",
+                "server_name": "a5f590g.nl9.hopnode.icu",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -209,31 +211,58 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "MMlg5Ub-KGnEj6Aj9EAqPPFJHihgPvTvCevCHwoLNko",
-                    "short_id": "416bf6228f312a0d"
+                    "public_key": "i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ",
+                    "short_id": "fc8e5fe34703dbb7"
                 }
+            },
+            "transport": {
+                "type": "grpc",
+                "service_name": "929bd1552ca3"
             }
         },
         {
-            "tag": "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [52]",
+            "tag": "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [41]",
             "type": "vless",
-            "server": "al.cloudload.org",
+            "server": "n4.fernstatic.com",
             "server_port": 443,
-            "uuid": "bb91dcce-035d-4759-b2d5-bd5bd63a283c",
+            "uuid": "ad295072-0049-4981-a9aa-6314c43e87e5",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "al.cloudload.org",
+                "server_name": "n4.fernstatic.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "safari"
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "eGTUZ3Yldc4A80oyCXEM0V5kULFUwM2NNF9QhDP4DSw",
-                    "short_id": "a1ab5a56bcca12"
+                    "public_key": "0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo",
+                    "short_id": "3b1a6acf74e481e7"
+                }
+            }
+        },
+        {
+            "tag": "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [52]",
+            "type": "vless",
+            "server": "6d0d3ct.se5.h1clayd.shop",
+            "server_port": 443,
+            "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "6d0d3ct.se5.h1clayd.shop",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
+                    "short_id": "5d790b096b251cd7"
                 }
             }
         }
