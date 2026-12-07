@@ -23,7 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [52]","type":"vless","server":"tr.subscriptionservice.ir","port":8443,"uuid":"f9684004-228f-4d1d-a036-c5cc3d9cecf9","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
+  - {"name":"🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [52]","type":"vless","server":"seq.sublinkplas.ir","port":12190,"uuid":"064bfe0c-923d-4882-9b2c-7a1d75fa108e","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"delivery.mp.microsoft.com","reality-opts":{"public-key":"33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM","short-id":"8101b9ba16eb77c7"}}
+  - {"name":"🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [53]","type":"vless","server":"seq.sublinkplas.ir","port":12190,"uuid":"aa4d3b26-6ba6-45ee-afcb-0098af320b74","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"delivery.mp.microsoft.com","reality-opts":{"public-key":"33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM","short-id":"3e5cba1bd6eb6221"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [52]'
+      - '🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [52]'
+      - '🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [53]'
 
   - name: 🌍 Global Media
     type: select
