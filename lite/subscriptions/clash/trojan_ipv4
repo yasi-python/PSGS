@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"147.45.210.139","port":443,"uuid":"8bc569d4-ecad-4e0a-adda-4aabf731e1b0","tls":true,"network":"tcp","client-fingerprint":null,"udp":true,"servername":"dl-cdn.alpinelinux.org","reality-opts":{"public-key":"wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28"}}
+  - {"name":"🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]","type":"trojan","server":"136.176.67.243","port":8443,"password":"3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV","skip-cert-verify":false}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]'
+      - '🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]'
 
   - name: 🌍 Global Media
     type: select

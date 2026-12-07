@@ -92,8 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [52]",
-                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [53]"
+                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [52]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -104,8 +104,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [52]",
-                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [53]"
+                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [52]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -192,48 +192,43 @@
             }
         },
         {
-            "tag": "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [52]",
+            "tag": "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [52]",
             "type": "vless",
-            "server": "seq.sublinkplas.ir",
-            "server_port": 12190,
-            "uuid": "064bfe0c-923d-4882-9b2c-7a1d75fa108e",
+            "server": "al.cloudload.org",
+            "server_port": 443,
+            "uuid": "bb91dcce-035d-4759-b2d5-bd5bd63a283c",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "delivery.mp.microsoft.com",
+                "server_name": "al.cloudload.org",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
+                    "fingerprint": "safari"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
-                    "short_id": "8101b9ba16eb77c7"
+                    "public_key": "eGTUZ3Yldc4A80oyCXEM0V5kULFUwM2NNF9QhDP4DSw",
+                    "short_id": "a1ab5a56bcca12"
                 }
             }
         },
         {
-            "tag": "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [53]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]",
             "type": "vless",
-            "server": "seq.sublinkplas.ir",
-            "server_port": 12190,
-            "uuid": "aa4d3b26-6ba6-45ee-afcb-0098af320b74",
+            "server": "static.148.97.98.91.clients.your-server.de",
+            "server_port": 2087,
+            "uuid": "d71b3ba3-84ad-405b-9716-6c3177f55141",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "delivery.mp.microsoft.com",
+                "server_name": "static.148.97.98.91.clients.your-server.de",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
-                    "short_id": "3e5cba1bd6eb6221"
+                    "fingerprint": "chrome"
                 }
             }
         }

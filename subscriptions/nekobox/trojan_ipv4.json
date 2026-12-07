@@ -80,7 +80,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇳🇱 NL | 🔒 TROJAN | @NamiraConfigs [40]",
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -91,7 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇳🇱 NL | 🔒 TROJAN | @NamiraConfigs [40]",
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -182,25 +184,41 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]",
-            "type": "vless",
-            "server": "147.45.210.139",
+            "tag": "🇳🇱 NL | 🔒 TROJAN | @NamiraConfigs [40]",
+            "type": "trojan",
+            "server": "177.202.92.11",
             "server_port": 443,
-            "uuid": "8bc569d4-ecad-4e0a-adda-4aabf731e1b0",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
+            "password": "M8Y-wBehs9poN-tL7BZyjntoarpZWHfW",
             "tls": {
                 "enabled": true,
-                "server_name": "dl-cdn.alpinelinux.org",
+                "server_name": "nltroja1.cryposikel.ru",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": null
-                },
-                "reality": {
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/trojan",
+                "headers": {
+                    "Host": "nltroja1.cryposikel.ru"
+                }
+            }
+        },
+        {
+            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]",
+            "type": "trojan",
+            "server": "136.176.67.243",
+            "server_port": 8443,
+            "password": "3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV",
+            "tls": {
+                "enabled": true,
+                "server_name": "fr.pipewer.com",
+                "insecure": true,
+                "utls": {
                     "enabled": true,
-                    "public_key": "wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28",
-                    "short_id": ""
+                    "fingerprint": "chrome"
                 }
             }
         }
