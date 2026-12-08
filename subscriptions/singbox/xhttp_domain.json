@@ -92,8 +92,10 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [40]",
-                "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [41]"
+                "🇨🇭 CH | 🔒 VLESS | @NamiraConfigs [48]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [53]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [56]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -104,8 +106,10 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [40]",
-                "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [41]"
+                "🇨🇭 CH | 🔒 VLESS | @NamiraConfigs [48]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [53]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [56]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -192,16 +196,62 @@
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [40]",
+            "tag": "🇨🇭 CH | 🔒 VLESS | @NamiraConfigs [48]",
             "type": "vless",
-            "server": "demsn.welnax.ir",
-            "server_port": 2087,
-            "uuid": "1915a834-9e8f-8d6e-04e8-13a2f6acde16",
+            "server": "b3d2.velqixa.ir",
+            "server_port": 443,
+            "uuid": "68b6f8b6-7bef-48f3-831a-8fe1e5a471da",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "aparat.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "MTa2kHwotmYeOcol1JsR5dSWRl1uDqQV1maWxV0IIww",
+                    "short_id": "44b770861fa4a052"
+                }
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]",
+            "type": "vless",
+            "server": "panel.jorvexo.ir",
+            "server_port": 1152,
+            "uuid": "bb942587-b9e5-41a1-97b2-eef35c8f2fcb",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "in.tradingview.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE",
+                    "short_id": "ead6bdba606219a2"
+                }
+            }
+        },
+        {
+            "tag": "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [53]",
+            "type": "vless",
+            "server": "fi1.detectivegame.world",
+            "server_port": 8010,
+            "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "demsn.welnax.ir",
+                "server_name": "fi1.detectivegame.world",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -210,25 +260,25 @@
             }
         },
         {
-            "tag": "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [41]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [56]",
             "type": "vless",
-            "server": "n4.fernstatic.com",
-            "server_port": 443,
-            "uuid": "ad295072-0049-4981-a9aa-6314c43e87e5",
+            "server": "panel.jorvexo.ir",
+            "server_port": 1152,
+            "uuid": "a27fb31a-4828-494b-a287-04f1d6202422",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "n4.fernstatic.com",
+                "server_name": "in.tradingview.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo",
-                    "short_id": "3b1a6acf74e481e7"
+                    "public_key": "Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE",
+                    "short_id": "ead6bdba606219a2"
                 }
             }
         }

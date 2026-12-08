@@ -92,8 +92,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
-                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [54]",
+                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [55]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [56]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -104,8 +105,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
-                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [54]",
+                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [55]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [56]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -192,41 +194,16 @@
             }
         },
         {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [54]",
             "type": "vless",
-            "server": "panel-silence.snqko10.workers.dev",
-            "server_port": 2053,
-            "uuid": "f81540ad-60b1-4217-ac84-60489b09d0aa",
-            "flow": "",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "panel-silence.snqko10.workers.dev",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/?ed=2048",
-                "headers": {
-                    "Host": "panel-silence.snqko10.workers.dev"
-                }
-            }
-        },
-        {
-            "tag": "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [52]",
-            "type": "vless",
-            "server": "6d0d3ct.se5.h1clayd.shop",
-            "server_port": 443,
-            "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+            "server": "vde.b.qaz.it.com",
+            "server_port": 9543,
+            "uuid": "a47bfd8d-1bcd-4724-ac9e-caf6b04eb8e1",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "6d0d3ct.se5.h1clayd.shop",
+                "server_name": "storage.yandexcloud.net",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -234,8 +211,54 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
-                    "short_id": "5d790b096b251cd7"
+                    "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+                    "short_id": "123abcdf"
+                }
+            }
+        },
+        {
+            "tag": "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [55]",
+            "type": "vless",
+            "server": "panel.jeprost.ir",
+            "server_port": 2083,
+            "uuid": "4535bfde-24db-4396-a3fe-2ea9352cc6db",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.samsung.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8",
+                    "short_id": "05de48de0dc9"
+                }
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [56]",
+            "type": "vless",
+            "server": "panel.jorvexo.ir",
+            "server_port": 1152,
+            "uuid": "a27fb31a-4828-494b-a287-04f1d6202422",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "in.tradingview.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE",
+                    "short_id": "ead6bdba606219a2"
                 }
             }
         }
