@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgWEhUVFBfSVBWNA==
+//profile-title: base64:UFNHIHwgVFJPSkFO
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -92,8 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇨🇭 CH | 🔒 VLESS | @NamiraConfigs [39]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [42]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [37]",
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -104,8 +104,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇨🇭 CH | 🔒 VLESS | @NamiraConfigs [39]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [42]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [37]",
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -192,50 +192,18 @@
             }
         },
         {
-            "tag": "🇨🇭 CH | 🔒 VLESS | @NamiraConfigs [39]",
-            "type": "vless",
-            "server": "85.208.69.43",
-            "server_port": 33055,
-            "uuid": "ce8faf30-b1d6-4a53-95a0-8520dc609db3",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "yandex.ru",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo",
-                    "short_id": "77"
-                }
-            }
+            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [37]",
+            "type": "trojan",
+            "server": "panel.jeprost.ir",
+            "server_port": 2097,
+            "password": "6e104a982b844d0f9ccfe64ffb6b3388"
         },
         {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [42]",
-            "type": "vless",
-            "server": "9.247.54.228",
-            "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "fc82dfx.nl8.h1clayd.click",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": null
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw",
-                    "short_id": "7b2b1a14a6e0630d"
-                }
-            }
+            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [42]",
+            "type": "trojan",
+            "server": "panel.jeprost.ir",
+            "server_port": 2097,
+            "password": "e14deb328895445a92cb09df7c353df1"
         }
     ],
     "route": {

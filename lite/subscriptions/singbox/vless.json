@@ -92,9 +92,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [51]",
-                "🇸🇰 SK | 🔒 VLESS | @NamiraConfigs [53]",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
+                "🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [49]",
+                "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [50]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -105,9 +105,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [51]",
-                "🇸🇰 SK | 🔒 VLESS | @NamiraConfigs [53]",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
+                "🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [49]",
+                "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [50]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -194,39 +194,48 @@
             }
         },
         {
-            "tag": "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [51]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
             "type": "vless",
-            "server": "144.31.4.91",
-            "server_port": 443,
-            "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+            "server": "212.80.221.85",
+            "server_port": 2083,
+            "uuid": "67333e70-6dec-4a66-ae01-37d951dfbc81",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "pl2.nfnpx.online",
+                "server_name": "play.google.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": null
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4",
-                    "short_id": "c47eebaddf019503"
+                    "public_key": "34LGZRaXmTZ60EBrxDOjXG5yiisKpgmcsuBV3aEWqUc",
+                    "short_id": "1f3760e88518b10f"
                 }
             }
         },
         {
-            "tag": "🇸🇰 SK | 🔒 VLESS | @NamiraConfigs [53]",
+            "tag": "🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [49]",
             "type": "vless",
-            "server": "196.245.153.92",
+            "server": "91.107.255.79",
+            "server_port": 8443,
+            "uuid": "bd43a9d1-a427-4359-845e-644e41f726b2",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp"
+        },
+        {
+            "tag": "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [50]",
+            "type": "vless",
+            "server": "trn37.mobileemdad.top",
             "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+            "uuid": "3d83dc75-2203-4319-b8d9-08587df0cc61",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "717252g.nl8.h1clayd.click",
+                "server_name": "delivery.mp.microsoft.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -234,37 +243,8 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU",
-                    "short_id": "d3bd772514c87d28"
-                }
-            },
-            "transport": {
-                "type": "grpc",
-                "service_name": "204adda7e3da"
-            }
-        },
-        {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [52]",
-            "type": "vless",
-            "server": "dry-snow-82af.xncncnxnnsnz.workers.dev",
-            "server_port": 8443,
-            "uuid": "70bd7e36-518b-4ff7-a185-9085d220bdda",
-            "flow": "",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "dry-snow-82af.xncncnxnnsnz.workers.dev",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/?ed=2560",
-                "headers": {
-                    "Host": "dry-snow-82af.xncncnxnnsnz.workers.dev"
+                    "public_key": "PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ",
+                    "short_id": "070a23aed243"
                 }
             }
         }
