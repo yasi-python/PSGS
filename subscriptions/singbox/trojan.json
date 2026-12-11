@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgVkxFU1NfRE9NQUlO
+//profile-title: base64:UFNHIHwgVFJPSkFO
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -92,7 +92,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔓 VLESS | @NamiraConfigs [50]"
+                "🇩🇪 DE | 🔒 TROJAN | @NamiraConfigs [46]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +103,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔓 VLESS | @NamiraConfigs [50]"
+                "🇩🇪 DE | 🔒 TROJAN | @NamiraConfigs [46]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,13 +190,20 @@
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔓 VLESS | @NamiraConfigs [50]",
-            "type": "vless",
-            "server": "no.krypton.info.tr",
-            "server_port": 1111,
-            "uuid": "91fecfe5-2b9e-4f65-96a3-ba5fc816be51",
-            "flow": "",
-            "packet_encoding": "xudp"
+            "tag": "🇩🇪 DE | 🔒 TROJAN | @NamiraConfigs [46]",
+            "type": "trojan",
+            "server": "46.203.233.127",
+            "server_port": 8446,
+            "password": "Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF",
+            "tls": {
+                "enabled": true,
+                "server_name": "filesf1c9.static.tv-av.fun",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            }
         }
     ],
     "route": {

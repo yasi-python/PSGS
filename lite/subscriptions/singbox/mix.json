@@ -89,9 +89,9 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [48]",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [49]",
-                "🇳🇱 NL | 🔓 VLESS | @NamiraConfigs [50]"
+                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [51]",
+                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [52]",
+                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -99,9 +99,9 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [48]",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [49]",
-                "🇳🇱 NL | 🔓 VLESS | @NamiraConfigs [50]"
+                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [51]",
+                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [52]",
+                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -113,39 +113,39 @@
             "type": "direct"
         },
         {
-            "tag": "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [48]",
+            "tag": "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [51]",
             "type": "vless",
-            "server": "196.242.10.27",
-            "server_port": 443,
-            "uuid": "2d6b68d0-8376-4338-8225-db1c8226a6eb",
+            "server": "196.196.204.165",
+            "server_port": 25353,
+            "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "8d3887t.nl25.h1clayd.shop",
+                "server_name": "storage-finland.peregrine-sub.net",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": null
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM",
-                    "short_id": "3c32e1d148f1b29c"
+                    "public_key": "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY",
+                    "short_id": "664b92f5168dd1b4"
                 }
             }
         },
         {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [49]",
+            "tag": "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [52]",
             "type": "vless",
-            "server": "172.67.150.10",
-            "server_port": 2087,
-            "uuid": "80d271f3-0cae-464a-878a-fd338fb43e1b",
+            "server": "89.22.224.146",
+            "server_port": 43788,
+            "uuid": "6fbd9bd1-ccd4-4e2f-a918-a0f871965763",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "cdn.va3lsho.cv",
+                "server_name": "ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -154,20 +154,34 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/ws-v8k3m9",
+                "path": "/@Marisa_kristi",
                 "headers": {
-                    "Host": "cdn.va3lsho.cv"
+                    "Host": "ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev"
                 }
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔓 VLESS | @NamiraConfigs [50]",
+            "tag": "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [53]",
             "type": "vless",
-            "server": "no.krypton.info.tr",
-            "server_port": 1111,
-            "uuid": "91fecfe5-2b9e-4f65-96a3-ba5fc816be51",
-            "flow": "",
-            "packet_encoding": "xudp"
+            "server": "109.122.195.183",
+            "server_port": 25565,
+            "uuid": "06fcc3c9-1853-4eaa-8ba4-de6b9a798939",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.pinterest.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": null
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo",
+                    "short_id": "fdf99d671c6af0"
+                }
+            }
         }
     ],
     "route": {
