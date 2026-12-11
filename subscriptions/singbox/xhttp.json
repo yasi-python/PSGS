@@ -92,10 +92,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [43]",
-                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [50]",
-                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [53]"
+                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [45]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -106,10 +103,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [43]",
-                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [50]",
-                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [53]"
+                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [45]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -196,94 +190,20 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
+            "tag": "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [45]",
             "type": "vless",
-            "server": "de-fra-2.opentun.net",
-            "server_port": 2053,
-            "uuid": "faf1e445-794c-4c2d-8838-ccd886c99e8b",
-            "flow": "xtls-rprx-vision",
+            "server": "edge-paris.telemetryapi.uk",
+            "server_port": 443,
+            "uuid": "6f25f9d8-3717-4070-8f58-40f6378aade7",
+            "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.bing.com",
+                "server_name": "edge-paris.telemetryapi.uk",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA",
-                    "short_id": "be7988e8"
-                }
-            }
-        },
-        {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [43]",
-            "type": "vless",
-            "server": "217.60.27.246",
-            "server_port": 24449,
-            "uuid": "9acefc01-f649-42f8-a09e-9d62414f140b",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "tgnl.blog-forme.ru",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "qq"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "qkwh_hd7pYmvQcABVy4IHMF9l_RtAOqqFqRhkRBVyQI",
-                    "short_id": "e114741e080317d4"
-                }
-            }
-        },
-        {
-            "tag": "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [50]",
-            "type": "vless",
-            "server": "109.122.195.183",
-            "server_port": 25565,
-            "uuid": "06fcc3c9-1853-4eaa-8ba4-de6b9a798939",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.pinterest.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": null
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo",
-                    "short_id": "fdf99d671c6af0"
-                }
-            }
-        },
-        {
-            "tag": "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [53]",
-            "type": "vless",
-            "server": "109.122.195.183",
-            "server_port": 25565,
-            "uuid": "06fcc3c9-1853-4eaa-8ba4-de6b9a798939",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.pinterest.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": null
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo",
-                    "short_id": "fdf99d671c6af0"
+                    "fingerprint": "chrome"
                 }
             }
         }

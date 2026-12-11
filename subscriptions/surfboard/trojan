@@ -9,12 +9,13 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-🇩🇪 DE | 🔒 TROJAN | @NamiraConfigs [46] = trojan, 46.203.233.127, 8446, password = Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF, skip-cert-verify = false
+🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [39] = trojan, panel.jeprost.ir, 2097, password = baa920d9708b4f73a2f66675c796965a, skip-cert-verify = false
+🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51] = trojan, panel.jeprost.ir, 2097, password = 862c6b3f8bff4451b9259464dfc51376, skip-cert-verify = false
 
 [Proxy Group]
-PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇩🇪 DE | 🔒 TROJAN | @NamiraConfigs [46]
-PSG-AUTO = url-test, 🇩🇪 DE | 🔒 TROJAN | @NamiraConfigs [46]
-PSG-FALLBACK = fallback, 🇩🇪 DE | 🔒 TROJAN | @NamiraConfigs [46]
+PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [39], 🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]
+PSG-AUTO = url-test, 🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [39], 🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]
+PSG-FALLBACK = fallback, 🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [39], 🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]
 
 [Rule]
 GEOIP,IR,DIRECT
