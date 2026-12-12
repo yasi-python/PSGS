@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]","type":"vless","server":"gcore.best-cloud.ir","port":443,"uuid":"c14f19c6-5bd9-4dcb-bcbd-00602bce555b","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"portal.gcore.com"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]'
 
   - name: 🌍 Global Media
     type: select

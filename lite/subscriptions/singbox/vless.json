@@ -92,8 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [52]",
-                "🇧🇿 BZ | 🔒 VLESS | @NamiraConfigs [53]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
+                "🚩 CF | 🔓 VLESS | @NamiraConfigs [49]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -104,8 +104,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [52]",
-                "🇧🇿 BZ | 🔒 VLESS | @NamiraConfigs [53]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
+                "🚩 CF | 🔓 VLESS | @NamiraConfigs [49]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -192,54 +192,31 @@
             }
         },
         {
-            "tag": "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [52]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
             "type": "vless",
-            "server": "92.53.189.245",
+            "server": "gcore.best-cloud.ir",
             "server_port": 443,
-            "uuid": "50414e45-4c5f-5a45-5553-548f3d923efa",
+            "uuid": "c14f19c6-5bd9-4dcb-bcbd-00602bce555b",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "j8zyajexutxs.gdzliieyu01s.workers.dev",
+                "server_name": "portal.gcore.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/stream/PANEL_ZEUS/548f3d923efa/loc-1",
-                "headers": {
-                    "Host": "j8zyajexutxs.gdzliieyu01s.workers.dev"
                 }
             }
         },
         {
-            "tag": "🇧🇿 BZ | 🔒 VLESS | @NamiraConfigs [53]",
+            "tag": "🚩 CF | 🔓 VLESS | @NamiraConfigs [49]",
             "type": "vless",
-            "server": "45.131.209.127",
-            "server_port": 443,
-            "uuid": "50414e45-4c5f-5a45-5553-548f3d923efa",
+            "server": "dev.rivenbrook.com",
+            "server_port": 22,
+            "uuid": "9df8abae-763c-00ff-90d1-1bb7955dbd9c",
             "flow": "",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "j8zyajexutxs.gdzliieyu01s.workers.dev",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/stream/PANEL_ZEUS/548f3d923efa/loc-0",
-                "headers": {
-                    "Host": "j8zyajexutxs.gdzliieyu01s.workers.dev"
-                }
-            }
+            "packet_encoding": "xudp"
         }
     ],
     "route": {

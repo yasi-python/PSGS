@@ -92,7 +92,11 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [45]"
+                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [37]",
+                "🇮🇷 IR | 🔓 VLESS | @NamiraConfigs [40]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [43]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [45]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +107,11 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [45]"
+                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [37]",
+                "🇮🇷 IR | 🔓 VLESS | @NamiraConfigs [40]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [43]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [45]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,16 +198,84 @@
             }
         },
         {
-            "tag": "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [45]",
+            "tag": "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [37]",
             "type": "vless",
-            "server": "edge-paris.telemetryapi.uk",
+            "server": "13.63.49.159",
+            "server_port": 57098,
+            "uuid": "181c4da3-41ea-4ff0-9289-8457a36c1257",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.cloudflare.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "G6TiP3ZTuAiyLFhehL21xFVYoCX3uST_Zz7dcLNvggQ",
+                    "short_id": "e1"
+                }
+            }
+        },
+        {
+            "tag": "🇮🇷 IR | 🔓 VLESS | @NamiraConfigs [40]",
+            "type": "vless",
+            "server": "nl-lin.zupqav.ir",
+            "server_port": 30001,
+            "uuid": "619b2693-9c1f-41ea-b4ed-1612e733e38d",
+            "flow": "",
+            "packet_encoding": "xudp"
+        },
+        {
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [43]",
+            "type": "vless",
+            "server": "static.138.190.233.167.clients.your-server.de",
             "server_port": 443,
-            "uuid": "6f25f9d8-3717-4070-8f58-40f6378aade7",
+            "uuid": "9df8abae-763c-4a62-90d1-1bb7955dbd9c",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "edge-paris.telemetryapi.uk",
+                "server_name": "static.138.190.233.167.clients.your-server.de",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [45]",
+            "type": "vless",
+            "server": "static.99.176.233.167.clients.your-server.de",
+            "server_port": 443,
+            "uuid": "77b55289-6a3d-4b6a-8f67-ed831df0fad3",
+            "flow": "",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "static.99.176.233.167.clients.your-server.de",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
+            "type": "vless",
+            "server": "gcore.best-cloud.ir",
+            "server_port": 443,
+            "uuid": "c14f19c6-5bd9-4dcb-bcbd-00602bce555b",
+            "flow": "",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "portal.gcore.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
