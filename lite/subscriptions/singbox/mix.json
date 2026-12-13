@@ -89,9 +89,9 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
-                "🚩 CF | 🔓 VLESS | @NamiraConfigs [49]",
-                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [50]"
+                "🇸🇪 SE | 🔒 TROJAN | @NamiraConfigs [51]",
+                "🇩🇪 DE | 🔒 TROJAN | @NamiraConfigs [52]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -99,9 +99,9 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
-                "🚩 CF | 🔓 VLESS | @NamiraConfigs [49]",
-                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [50]"
+                "🇸🇪 SE | 🔒 TROJAN | @NamiraConfigs [51]",
+                "🇩🇪 DE | 🔒 TROJAN | @NamiraConfigs [52]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -113,38 +113,45 @@
             "type": "direct"
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
-            "type": "vless",
-            "server": "gcore.best-cloud.ir",
-            "server_port": 443,
-            "uuid": "c14f19c6-5bd9-4dcb-bcbd-00602bce555b",
-            "flow": "",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "portal.gcore.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
+            "tag": "🇸🇪 SE | 🔒 TROJAN | @NamiraConfigs [51]",
+            "type": "trojan",
+            "server": "xuipanel.ahbpanel.ir",
+            "server_port": 21001,
+            "password": "DYoBmr7B2oYVnRqqGgj059BP%2BqvqHSzAEUVYrSzkAjY%3D"
+        },
+        {
+            "tag": "🇩🇪 DE | 🔒 TROJAN | @NamiraConfigs [52]",
+            "type": "trojan",
+            "server": "272727-uwbsbshsusu-2880000000.kafsh-topakin.ir",
+            "server_port": 24538,
+            "password": "bcLXVPMMnH",
+            "transport": {
+                "type": "grpc",
+                "service_name": "BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray"
             }
         },
         {
-            "tag": "🚩 CF | 🔓 VLESS | @NamiraConfigs [49]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]",
             "type": "vless",
-            "server": "dev.rivenbrook.com",
-            "server_port": 22,
-            "uuid": "9df8abae-763c-00ff-90d1-1bb7955dbd9c",
-            "flow": "",
-            "packet_encoding": "xudp"
-        },
-        {
-            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [50]",
-            "type": "trojan",
-            "server": "panel.jeprost.ir",
-            "server_port": 2097,
-            "password": "72c40b2f2d2746d3b4f793767d441c73"
+            "server": "one.dzen-de-1.com",
+            "server_port": 443,
+            "uuid": "2b422539-d2d0-4b19-88f5-2c0f89eab43c",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "one.dzen-de-1.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg",
+                    "short_id": "19aa22f681923dc8"
+                }
+            }
         }
     ],
     "route": {

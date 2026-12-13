@@ -92,8 +92,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
-                "🚩 CF | 🔓 VLESS | @NamiraConfigs [49]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -104,8 +103,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
-                "🚩 CF | 🔓 VLESS | @NamiraConfigs [49]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -192,31 +190,27 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]",
             "type": "vless",
-            "server": "gcore.best-cloud.ir",
+            "server": "one.dzen-de-1.com",
             "server_port": 443,
-            "uuid": "c14f19c6-5bd9-4dcb-bcbd-00602bce555b",
-            "flow": "",
+            "uuid": "2b422539-d2d0-4b19-88f5-2c0f89eab43c",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "portal.gcore.com",
+                "server_name": "one.dzen-de-1.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg",
+                    "short_id": "19aa22f681923dc8"
                 }
             }
-        },
-        {
-            "tag": "🚩 CF | 🔓 VLESS | @NamiraConfigs [49]",
-            "type": "vless",
-            "server": "dev.rivenbrook.com",
-            "server_port": 22,
-            "uuid": "9df8abae-763c-00ff-90d1-1bb7955dbd9c",
-            "flow": "",
-            "packet_encoding": "xudp"
         }
     ],
     "route": {

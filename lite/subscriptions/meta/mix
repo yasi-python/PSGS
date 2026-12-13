@@ -23,8 +23,9 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]","type":"vless","server":"gcore.best-cloud.ir","port":443,"uuid":"c14f19c6-5bd9-4dcb-bcbd-00602bce555b","tls":true,"network":"xhttp","client-fingerprint":"chrome","udp":true,"servername":"portal.gcore.com"}
-  - {"name":"🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [50]","type":"trojan","server":"panel.jeprost.ir","port":2097,"password":"72c40b2f2d2746d3b4f793767d441c73","skip-cert-verify":false}
+  - {"name":"🇸🇪 SE | 🔒 TROJAN | @NamiraConfigs [51]","type":"trojan","server":"xuipanel.ahbpanel.ir","port":21001,"password":"DYoBmr7B2oYVnRqqGgj059BP%2BqvqHSzAEUVYrSzkAjY%3D","skip-cert-verify":false}
+  - {"name":"🇩🇪 DE | 🔒 TROJAN | @NamiraConfigs [52]","type":"trojan","server":"272727-uwbsbshsusu-2880000000.kafsh-topakin.ir","port":24538,"password":"bcLXVPMMnH","skip-cert-verify":false}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]","type":"vless","server":"one.dzen-de-1.com","port":443,"uuid":"2b422539-d2d0-4b19-88f5-2c0f89eab43c","tls":true,"network":"raw","client-fingerprint":"firefox","udp":true,"servername":"one.dzen-de-1.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg","short-id":"19aa22f681923dc8"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,8 +39,9 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]'
-      - '🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [50]'
+      - '🇸🇪 SE | 🔒 TROJAN | @NamiraConfigs [51]'
+      - '🇩🇪 DE | 🔒 TROJAN | @NamiraConfigs [52]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]'
 
   - name: 🌍 Global Media
     type: select
