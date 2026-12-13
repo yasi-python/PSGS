@@ -92,10 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [39]",
-                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [43]",
-                "🇦🇱 AL | 🔒 VLESS | @NamiraConfigs [45]",
-                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [47]"
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [41]",
+                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [44]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -106,10 +104,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [39]",
-                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [43]",
-                "🇦🇱 AL | 🔒 VLESS | @NamiraConfigs [45]",
-                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [47]"
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [41]",
+                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [44]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -196,16 +192,16 @@
             }
         },
         {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [39]",
+            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [41]",
             "type": "vless",
-            "server": "141.101.115.1",
-            "server_port": 8443,
-            "uuid": "027076da-bc18-4782-9bd0-507d0c02710f",
+            "server": "162.159.135.42",
+            "server_port": 443,
+            "uuid": "0aab9927-a293-4e3c-83cc-84d468121a8f",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "cf-config-panel.sukot.workers.dev",
+                "server_name": "flr-panel.mahdiabareshi1389dev.workers.dev",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -214,23 +210,23 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/?ed=2048fp=android",
+                "path": "/0aab9927-a293-4e3c-83cc-84d468121a8f?ed=2560",
                 "headers": {
-                    "Host": "cf-config-panel.sukot.workers.dev"
+                    "Host": "flr-panel.mahdiabareshi1389dev.workers.dev"
                 }
             }
         },
         {
-            "tag": "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [43]",
+            "tag": "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [44]",
             "type": "vless",
-            "server": "45.15.165.61",
+            "server": "144.31.4.162",
             "server_port": 443,
-            "uuid": "fab71197-5598-4a76-bbae-2fa987aee399",
+            "uuid": "c3baac4e-e52f-45ef-9969-69167298387d",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "fi.nepulsed.org",
+                "server_name": "utukij.ultra-page.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -238,53 +234,8 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0",
-                    "short_id": "2d68a3ea032368b8"
-                }
-            }
-        },
-        {
-            "tag": "🇦🇱 AL | 🔒 VLESS | @NamiraConfigs [45]",
-            "type": "vless",
-            "server": "130.49.189.27",
-            "server_port": 443,
-            "uuid": "c45deb3c-18a7-4fbd-849c-525503c0e2a0",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "dji.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0",
-                    "short_id": "09487e55"
-                }
-            },
-            "transport": {
-                "type": "grpc",
-                "service_name": "grpc"
-            }
-        },
-        {
-            "tag": "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [47]",
-            "type": "vless",
-            "server": "5.222.66.191",
-            "server_port": 443,
-            "uuid": "4d961088-356b-4a43-bbae-519aa7bcca8a",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "tcptlsdigikala.savfasf.ir",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
+                    "public_key": "JaP4bhvIMW-l7T0_RkLra59DeBYI6W9XemKa8MyRPSY",
+                    "short_id": "6c6082a2223c1d03"
                 }
             }
         }

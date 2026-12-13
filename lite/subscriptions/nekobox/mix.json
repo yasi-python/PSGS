@@ -77,9 +77,9 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇸🇪 SE | 🔒 TROJAN | @NamiraConfigs [51]",
-                "🇩🇪 DE | 🔒 TROJAN | @NamiraConfigs [52]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
+                "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [52]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [53]",
+                "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [54]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -87,9 +87,9 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇸🇪 SE | 🔒 TROJAN | @NamiraConfigs [51]",
-                "🇩🇪 DE | 🔒 TROJAN | @NamiraConfigs [52]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
+                "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [52]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [53]",
+                "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [54]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -105,34 +105,25 @@
             "type": "direct"
         },
         {
-            "tag": "🇸🇪 SE | 🔒 TROJAN | @NamiraConfigs [51]",
-            "type": "trojan",
-            "server": "xuipanel.ahbpanel.ir",
-            "server_port": 21001,
-            "password": "DYoBmr7B2oYVnRqqGgj059BP%2BqvqHSzAEUVYrSzkAjY%3D"
-        },
-        {
-            "tag": "🇩🇪 DE | 🔒 TROJAN | @NamiraConfigs [52]",
-            "type": "trojan",
-            "server": "272727-uwbsbshsusu-2880000000.kafsh-topakin.ir",
-            "server_port": 24538,
-            "password": "bcLXVPMMnH",
-            "transport": {
-                "type": "grpc",
-                "service_name": "BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray"
-            }
-        },
-        {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]",
+            "tag": "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [52]",
             "type": "vless",
-            "server": "one.dzen-de-1.com",
+            "server": "trx.koomeh.net",
+            "server_port": 80,
+            "uuid": "5cdb2d1d-f01b-46a3-8f53-524750fa704e",
+            "flow": "",
+            "packet_encoding": "xudp"
+        },
+        {
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [53]",
+            "type": "vless",
+            "server": "ultranl13.scalenot.com",
             "server_port": 443,
-            "uuid": "2b422539-d2d0-4b19-88f5-2c0f89eab43c",
+            "uuid": "a9326747-fcd9-466d-b451-9495457edfae",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "one.dzen-de-1.com",
+                "server_name": "ultranl13.scalenot.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -140,10 +131,19 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg",
-                    "short_id": "19aa22f681923dc8"
+                    "public_key": "KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo",
+                    "short_id": "48900d5e744ad448"
                 }
             }
+        },
+        {
+            "tag": "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [54]",
+            "type": "vless",
+            "server": "trx.koomeh.net",
+            "server_port": 80,
+            "uuid": "5cdb2d1d-f01b-46a3-8f53-524750fa704e",
+            "flow": "",
+            "packet_encoding": "xudp"
         }
     ],
     "route": {
