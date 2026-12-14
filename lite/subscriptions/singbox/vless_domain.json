@@ -92,9 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [52]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [53]",
-                "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [54]"
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -105,9 +104,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [52]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [53]",
-                "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [54]"
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -194,45 +192,47 @@
             }
         },
         {
-            "tag": "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [52]",
+            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [50]",
             "type": "vless",
-            "server": "trx.koomeh.net",
-            "server_port": 80,
-            "uuid": "5cdb2d1d-f01b-46a3-8f53-524750fa704e",
+            "server": "working.amkg1566.workers.dev",
+            "server_port": 8443,
+            "uuid": "8c5dd1d0-9981-4d2d-ab37-d6aece0ed8dc",
             "flow": "",
-            "packet_encoding": "xudp"
-        },
-        {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [53]",
-            "type": "vless",
-            "server": "ultranl13.scalenot.com",
-            "server_port": 443,
-            "uuid": "a9326747-fcd9-466d-b451-9495457edfae",
-            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "ultranl13.scalenot.com",
+                "server_name": "working.amkg1566.workers.dev",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo",
-                    "short_id": "48900d5e744ad448"
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/?ed=2048",
+                "headers": {
+                    "Host": "working.amkg1566.workers.dev"
                 }
             }
         },
         {
-            "tag": "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [54]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]",
             "type": "vless",
-            "server": "trx.koomeh.net",
-            "server_port": 80,
-            "uuid": "5cdb2d1d-f01b-46a3-8f53-524750fa704e",
-            "flow": "",
-            "packet_encoding": "xudp"
+            "server": "de9.hagrid-connected.com",
+            "server_port": 443,
+            "uuid": "27edfb48-0339-4158-a0d3-049878f1958c",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "de9.hagrid-connected.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            }
         }
     ],
     "route": {
