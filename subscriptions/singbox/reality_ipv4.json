@@ -92,7 +92,10 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [37]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [38]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [41]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [42]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [45]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +106,10 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [37]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [38]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [41]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [42]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [45]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,16 +196,62 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [37]",
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [38]",
             "type": "vless",
-            "server": "212.80.221.206",
-            "server_port": 3939,
-            "uuid": "df194ac5-ecd9-4847-a6bf-6bf29a5fcf1f",
+            "server": "80.173.69.130",
+            "server_port": 443,
+            "uuid": "62deeb41-1e34-49e7-9b95-a06f31adce47",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "ai.android",
+                "server_name": "www.google.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "qq"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "4YuTKuZdSGKKaLUPRi1ielD3QsMjewLj_RB_NOf83Xs",
+                    "short_id": "92d328b6401f14db"
+                }
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [41]",
+            "type": "vless",
+            "server": "62.144.51.142",
+            "server_port": 36563,
+            "uuid": "5825024b-716f-40e6-bdf9-2a1a5da6db51",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "it.nvidia.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "Lw9TPEYdwP4Q-1oz3GHzwbITYSWjTy1utvZCDziSRmU",
+                    "short_id": "84a36941b3553853"
+                }
+            }
+        },
+        {
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [42]",
+            "type": "vless",
+            "server": "77.73.135.69",
+            "server_port": 443,
+            "uuid": "cc0057ef-b6db-447b-afcc-3a4f97f77dad",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "googlecommerce.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -207,8 +259,31 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA",
-                    "short_id": "d9a2600fdecd7be2"
+                    "public_key": "l8_MR8n8uGxd6dbI5jEYF4dLk45rs7cOI562q69xYUE",
+                    "short_id": "c013bae25924"
+                }
+            }
+        },
+        {
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [45]",
+            "type": "vless",
+            "server": "80.173.69.130",
+            "server_port": 8443,
+            "uuid": "62deeb41-1e34-49e7-9b95-a06f31adce47",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.google.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "qq"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "1SCVqx_7s9OAUBQwBXNpLkHsUuCz88hbdYdXdVIp5GE",
+                    "short_id": "a294e6ef57920b32"
                 }
             }
         }

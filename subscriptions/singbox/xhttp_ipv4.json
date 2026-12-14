@@ -92,7 +92,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [38]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +103,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [38]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,20 +190,25 @@
             }
         },
         {
-            "tag": "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [49]",
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [38]",
             "type": "vless",
-            "server": "196.240.6.122",
+            "server": "80.173.69.130",
             "server_port": 443,
-            "uuid": "96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50",
-            "flow": "",
+            "uuid": "62deeb41-1e34-49e7-9b95-a06f31adce47",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "96c7d0b7.ferrin.uk",
+                "server_name": "www.google.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "qq"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "4YuTKuZdSGKKaLUPRi1ielD3QsMjewLj_RB_NOf83Xs",
+                    "short_id": "92d328b6401f14db"
                 }
             }
         }

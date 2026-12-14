@@ -80,8 +80,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [39]",
-                "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [38]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -92,8 +91,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [39]",
-                "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [38]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -184,43 +182,25 @@
             }
         },
         {
-            "tag": "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [39]",
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [38]",
             "type": "vless",
-            "server": "tr.parsclad.ir",
-            "server_port": 34562,
-            "uuid": "5cb7f8c7-e52d-474e-b6d6-441ef92eba17",
+            "server": "80.173.69.130",
+            "server_port": 443,
+            "uuid": "62deeb41-1e34-49e7-9b95-a06f31adce47",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "api.semiconductor.samsung.com",
+                "server_name": "www.google.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "qq"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "XA38yaPccZcxcXuBha_PolFKj9vdbWtQKchyZQB2YFM",
-                    "short_id": "d997896d2867"
-                }
-            }
-        },
-        {
-            "tag": "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [49]",
-            "type": "vless",
-            "server": "196.240.6.122",
-            "server_port": 443,
-            "uuid": "96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50",
-            "flow": "",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "96c7d0b7.ferrin.uk",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
+                    "public_key": "4YuTKuZdSGKKaLUPRi1ielD3QsMjewLj_RB_NOf83Xs",
+                    "short_id": "92d328b6401f14db"
                 }
             }
         }
