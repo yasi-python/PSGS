@@ -80,7 +80,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇸🇬 SG | 🔒 VLESS | @NamiraConfigs [52]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -91,7 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇸🇬 SG | 🔒 VLESS | @NamiraConfigs [52]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -182,16 +184,34 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [52]",
+            "tag": "🇸🇬 SG | 🔒 VLESS | @NamiraConfigs [52]",
             "type": "vless",
-            "server": "gormesabzi.jafarghasemiturkk.ir",
-            "server_port": 8080,
-            "uuid": "1ea86880-a42a-4aa5-a8c7-7365596ce932",
+            "server": "www.yearn.studio",
+            "server_port": 443,
+            "uuid": "29629c8b-d365-44ce-ac46-47fe242fd84d",
+            "flow": "",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.yearn.studio",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]",
+            "type": "vless",
+            "server": "f96eb7fd66d4.salzivo.ir",
+            "server_port": 5531,
+            "uuid": "05295050-c3de-46a0-a563-96314ac6f5e8",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "www.hetzner.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -199,8 +219,8 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k",
-                    "short_id": "165901123375ee36"
+                    "public_key": "2OuZJuGEcFH3briNXZhKUPmvyDbq86JHdGRi5s-vEwg",
+                    "short_id": "67d105061597d8aa"
                 }
             }
         }
