@@ -92,7 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [47]"
+                "❔ XX | 🔒 VLESS | @NamiraConfigs [38]",
+                "❔ XX | 🔒 VLESS | @NamiraConfigs [40]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +104,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [47]"
+                "❔ XX | 🔒 VLESS | @NamiraConfigs [38]",
+                "❔ XX | 🔒 VLESS | @NamiraConfigs [40]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,16 +192,16 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [47]",
+            "tag": "❔ XX | 🔒 VLESS | @NamiraConfigs [38]",
             "type": "vless",
-            "server": "xray2.rocket-x0net.com",
-            "server_port": 37225,
-            "uuid": "322aed00-af0a-4598-aa7b-eb856dbb80f3",
+            "server": "109.94.164.216",
+            "server_port": 8080,
+            "uuid": "b518efd1-502d-403e-b734-4abee82ec5ec",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "weatherunderground.com",
+                "server_name": "www.aparat.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -207,8 +209,26 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "49zu90bynSWP6ohnET3OqWVkTwlZx7KoyzTEHj8C7mM",
-                    "short_id": "6516095861"
+                    "public_key": "Bi2qpMSXxG_4HP1YUAE4oM82s7fOD55PJ1wiTpJCPQ8",
+                    "short_id": "feb1e461"
+                }
+            }
+        },
+        {
+            "tag": "❔ XX | 🔒 VLESS | @NamiraConfigs [40]",
+            "type": "vless",
+            "server": "clou.hbtn.ir",
+            "server_port": 443,
+            "uuid": "ae6a4352-1438-4aeb-9b67-780a83ad6788",
+            "flow": "",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "sarbedaranbiya.studyturk.ir",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
                 }
             }
         }

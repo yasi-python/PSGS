@@ -80,7 +80,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 TROJAN | @NamiraConfigs [50]"
+                "❔ XX | 🔒 VLESS | @NamiraConfigs [38]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -91,7 +91,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 TROJAN | @NamiraConfigs [50]"
+                "❔ XX | 🔒 VLESS | @NamiraConfigs [38]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -182,25 +182,25 @@
             }
         },
         {
-            "tag": "🚩 CF | 🔒 TROJAN | @NamiraConfigs [50]",
-            "type": "trojan",
-            "server": "104.18.43.174",
-            "server_port": 443,
-            "password": "xhl549341",
+            "tag": "❔ XX | 🔒 VLESS | @NamiraConfigs [38]",
+            "type": "vless",
+            "server": "109.94.164.216",
+            "server_port": 8080,
+            "uuid": "b518efd1-502d-403e-b734-4abee82ec5ec",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "tro.baiyi.cloudns.org",
+                "server_name": "www.aparat.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/",
-                "headers": {
-                    "Host": "tro.baiyi.cloudns.org"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "Bi2qpMSXxG_4HP1YUAE4oM82s7fOD55PJ1wiTpJCPQ8",
+                    "short_id": "feb1e461"
                 }
             }
         }
