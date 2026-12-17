@@ -80,11 +80,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [40]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [41]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [43]",
-                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [47]",
-                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [42]",
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [46]",
+                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -95,11 +93,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [40]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [41]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [43]",
-                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [47]",
-                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [42]",
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [46]",
+                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,39 +186,16 @@
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [40]",
+            "tag": "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [42]",
             "type": "vless",
-            "server": "164.37.224.51",
-            "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+            "server": "31.77.75.78",
+            "server_port": 49184,
+            "uuid": "55eb34d8-5d1a-4417-9ef8-93d7afdbf721",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "e60833x.nl7.h1clayd.click",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": null
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q",
-                    "short_id": "2d2598d60447a967"
-                }
-            }
-        },
-        {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [41]",
-            "type": "vless",
-            "server": "109.120.147.59",
-            "server_port": 443,
-            "uuid": "a3f660a6-e34a-4130-85dd-f0c4e938dae5",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "dl-cdn.alpinelinux.org",
+                "server_name": "31.77.75.78.sslip.io",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -230,63 +203,47 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28",
-                    "short_id": ""
+                    "public_key": "UjcoHYqMPTvSH_fqVilcb9_dOfTRBJxlPMRmyVyq6kM",
+                    "short_id": "b4"
                 }
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [43]",
+            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [46]",
             "type": "vless",
-            "server": "48.102.246.59",
-            "server_port": 2053,
-            "uuid": "cc3cb40d-6cf6-48b1-889c-d5e0286d8daa",
+            "server": "104.19.222.91",
+            "server_port": 2096,
+            "uuid": "b1092c37-4b88-4659-a8a1-9fe996f0f304",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "stream.flagman.click",
+                "server_name": "c1.arvnovin.cv",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
                 }
-            }
-        },
-        {
-            "tag": "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [47]",
-            "type": "vless",
-            "server": "179.253.95.167",
-            "server_port": 8443,
-            "uuid": "d0bbde3f-b0c1-427d-afbb-61e2a0e7e061",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "179-253-95-167.nip.io",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "CaiFtjewWx5iv7SQiOx9bayaWuMDet4P2zsc6EecIhQ",
-                    "short_id": "ecadb24f270b5e29"
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/assets/v2/sync",
+                "headers": {
+                    "Host": "c1.arvnovin.cv"
                 }
             }
         },
         {
-            "tag": "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [49]",
+            "tag": "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [51]",
             "type": "vless",
-            "server": "179.253.95.78",
+            "server": "179.253.95.102",
             "server_port": 8443,
-            "uuid": "e2585510-5cb9-4626-b9a1-c6bc90f73970",
+            "uuid": "ed2221a0-8ffa-4e83-bd7e-d196f0f18bae",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "179-253-95-78.nip.io",
+                "server_name": "179-253-95-102.nip.io",
                 "insecure": true,
                 "utls": {
                     "enabled": true,

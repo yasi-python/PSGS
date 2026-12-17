@@ -92,8 +92,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [40]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [43]"
+                "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [47]",
+                "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [52]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -104,8 +105,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [40]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [43]"
+                "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [47]",
+                "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [52]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -192,43 +194,71 @@
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [40]",
+            "tag": "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [47]",
             "type": "vless",
-            "server": "164.37.224.51",
-            "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+            "server": "ee-node.usel.pro",
+            "server_port": 9443,
+            "uuid": "946b94a9-0aad-4054-950d-f5033179698d",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "e60833x.nl7.h1clayd.click",
+                "server_name": "online.leo-school.uk",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": null
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q",
-                    "short_id": "2d2598d60447a967"
+                    "public_key": "PFfhjDg-4jiO_H11eF1hprxDMR0CQj1vOoSS-DOKEAA",
+                    "short_id": "e36102d239fb42de"
                 }
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [43]",
+            "tag": "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [49]",
             "type": "vless",
-            "server": "48.102.246.59",
-            "server_port": 2053,
-            "uuid": "cc3cb40d-6cf6-48b1-889c-d5e0286d8daa",
-            "flow": "",
+            "server": "tr.devmixa.ir",
+            "server_port": 8443,
+            "uuid": "b9ec45d9-0e0e-41e7-9807-937eebe982fd",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "stream.flagman.click",
+                "server_name": "aparat.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "MYeG5kHdzNLE4aQzoO84NL_x0W2NC-voYGUTi1sO93s",
+                    "short_id": "866620a6c222c04c"
+                }
+            }
+        },
+        {
+            "tag": "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [52]",
+            "type": "vless",
+            "server": "tr2.devmixa.ir",
+            "server_port": 8443,
+            "uuid": "b9ec45d9-0e0e-41e7-9807-937eebe982fd",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "aparat.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "MYeG5kHdzNLE4aQzoO84NL_x0W2NC-voYGUTi1sO93s",
+                    "short_id": "866620a6c222c04c"
                 }
             }
         }
