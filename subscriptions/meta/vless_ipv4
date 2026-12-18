@@ -23,9 +23,13 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [36]","type":"vless","server":"62.144.51.142","port":2087,"uuid":"cd0139f3-990f-4a29-bcf2-f0a33f254499","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","reality-opts":{"public-key":"-Ys2LCoQ6XhSlttpQ-YlsIP2zgMj73spCq48csv--Rg","short-id":"3733"}}
-  - {"name":"🇨🇿 CZ | 🔒 VLESS | @NamiraConfigs [38]","type":"vless","server":"91.146.124.16","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [39]","type":"vless","server":"62.144.51.142","port":2083,"uuid":"cd0139f3-990f-4a29-bcf2-f0a33f254499","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"intel.com","reality-opts":{"public-key":"TUa6gyvISk2ykb1yY_BFOuJV0Gqtht15i7PUXjP5nGk","short-id":"4087e5a6df"}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [39]","type":"vless","server":"172.64.150.13","port":2083,"uuid":"bd6c11e0-0233-4fb1-ba97-8d5f16d7155f","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"site.check-looks.space","ws-opts":{"path":"/?Telegram---@MTMVPN---@MTMVPN---@MTMVPN---@MTMVPN","headers":{"Host":"site.check-looks.space"}}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [40]","type":"vless","server":"104.17.145.145","port":2083,"uuid":"bd6c11e0-0233-4fb1-ba97-8d5f16d7155f","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"site.check-looks.space","ws-opts":{"path":"/?TELEGRAM--@MTMVPN--@MTMVPN--@MTMVPN--@mtmvpn?ed=2560","headers":{"Host":"site.check-looks.space"}}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [42]","type":"vless","server":"2.26.54.230","port":443,"uuid":"67455768-a343-4193-b132-99674fbcc225","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"coverde.pulsedvpn.ru","flow":"xtls-rprx-vision","reality-opts":{"public-key":"A8RKqh4Afnfpu9wZWz4qV_ywLx5FeaZ9goLd8UkFQ3A","short-id":"0f6bb121f5383257"}}
+  - {"name":"🇭🇰 HK | 🔒 VLESS | @NamiraConfigs [43]","type":"vless","server":"82.24.145.222","port":443,"uuid":"c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"e842det.lv1.hopnode.icu","reality-opts":{"public-key":"7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw","short-id":"0b33dbeefa773325"}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]","type":"vless","server":"5.75.168.82","port":64361,"uuid":"aaed8b49-d3a0-4ec7-a000-e63c7dfecd51","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"play.google.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM","short-id":"aa74a7a98e86f2ed"}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"172.64.150.205","port":2083,"uuid":"bd6c11e0-0233-4fb1-ba97-8d5f16d7155f","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"site.check-looks.space","ws-opts":{"path":"/?TELEGRAM--mtmvpn--MTMVPN--mtmvpn--MTMVPN?ed=2560","headers":{"Host":"site.check-looks.space"}}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"104.19.52.70","port":8443,"uuid":"fceb3200-2516-47d2-8e28-d04ecde9427a","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"ws-opts":{"path":"/fp=chrome","headers":{"Host":"edge-fef90023.pages.dev"}}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -39,9 +43,13 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [36]'
-      - '🇨🇿 CZ | 🔒 VLESS | @NamiraConfigs [38]'
-      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [39]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [39]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [40]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [42]'
+      - '🇭🇰 HK | 🔒 VLESS | @NamiraConfigs [43]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [48]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [50]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [51]'
 
   - name: 🌍 Global Media
     type: select

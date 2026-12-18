@@ -77,9 +77,9 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇸🇬 SG | 🔒 VLESS | @NamiraConfigs [48]",
-                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [49]",
-                "🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [50]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [49]",
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [50]",
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -87,9 +87,9 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇸🇬 SG | 🔒 VLESS | @NamiraConfigs [48]",
-                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [49]",
-                "🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [50]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [49]",
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [50]",
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -105,16 +105,23 @@
             "type": "direct"
         },
         {
-            "tag": "🇸🇬 SG | 🔒 VLESS | @NamiraConfigs [48]",
+            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [49]",
+            "type": "trojan",
+            "server": "panel.jeprost.ir",
+            "server_port": 2097,
+            "password": "b58fd30b9687414ab19add2c9fe548c9"
+        },
+        {
+            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [50]",
             "type": "vless",
-            "server": "154.194.12.251",
-            "server_port": 443,
-            "uuid": "50414e45-4c5f-5a45-5553-872babc7e24d",
+            "server": "172.64.150.205",
+            "server_port": 2083,
+            "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "1jzx8seluqcs.mahdiharchegani.workers.dev",
+                "server_name": "site.check-looks.space",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -123,55 +130,34 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/stream/PANEL_ZEUS/872babc7e24d/loc-0",
+                "path": "/?TELEGRAM--mtmvpn--MTMVPN--mtmvpn--MTMVPN?ed=2560",
                 "headers": {
-                    "Host": "1jzx8seluqcs.mahdiharchegani.workers.dev"
+                    "Host": "site.check-looks.space"
                 }
             }
         },
         {
-            "tag": "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [49]",
+            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
             "type": "vless",
-            "server": "38.114.120.4",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-            "flow": "xtls-rprx-vision",
+            "server": "104.19.52.70",
+            "server_port": 8443,
+            "uuid": "fceb3200-2516-47d2-8e28-d04ecde9427a",
+            "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "cloudflare.com",
+                "server_name": "104.19.52.70",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "random"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
+                    "fingerprint": "chrome"
                 }
-            }
-        },
-        {
-            "tag": "🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [50]",
-            "type": "vless",
-            "server": "0dbe20t.pl9.pellwick.top",
-            "server_port": 443,
-            "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "0dbe20t.pl9.pellwick.top",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "firefox"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM",
-                    "short_id": "a0b179dd8354b7b2"
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/fp=chrome",
+                "headers": {
+                    "Host": "104.19.52.70"
                 }
             }
         }
