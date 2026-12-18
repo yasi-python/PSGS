@@ -80,8 +80,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [50]",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [51]",
+                "🇧🇪 BE | 🔒 VLESS | @NamiraConfigs [52]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -92,8 +93,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [50]",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [51]",
+                "🇧🇪 BE | 🔒 VLESS | @NamiraConfigs [52]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -184,52 +186,71 @@
             }
         },
         {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [50]",
+            "tag": "🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [51]",
             "type": "vless",
-            "server": "172.64.150.205",
-            "server_port": 2083,
-            "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-            "flow": "",
+            "server": "130.193.35.57",
+            "server_port": 9098,
+            "uuid": "4ef4b9ea-b8d4-58d5-9a75-c1a2e736e859",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "site.check-looks.space",
+                "server_name": "promelec.ru",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/?TELEGRAM--mtmvpn--MTMVPN--mtmvpn--MTMVPN?ed=2560",
-                "headers": {
-                    "Host": "site.check-looks.space"
+                    "fingerprint": null
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA",
+                    "short_id": "34a4c32f"
                 }
             }
         },
         {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
+            "tag": "🇧🇪 BE | 🔒 VLESS | @NamiraConfigs [52]",
             "type": "vless",
-            "server": "104.19.52.70",
-            "server_port": 8443,
-            "uuid": "fceb3200-2516-47d2-8e28-d04ecde9427a",
-            "flow": "",
+            "server": "82.152.192.58",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "104.19.52.70",
+                "server_name": "cloudflare.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
+                }
+            }
+        },
+        {
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [53]",
+            "type": "vless",
+            "server": "199.195.198.44",
+            "server_port": 443,
+            "uuid": "89fe9fc2-c19b-5a13-ac5d-13edc7a408e8",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "gateway.icloud.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/fp=chrome",
-                "headers": {
-                    "Host": "104.19.52.70"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "pU6GeeLYaSzkwHX9DYSsXoCOKqxwNW516OqWC51EAFE",
+                    "short_id": "7c5ccad252201846"
                 }
             }
         }
