@@ -92,8 +92,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇫🇷 FR | 🔓 VLESS | @NamiraConfigs [49]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]"
+                "🇸🇬 SG | 🔒 VLESS | @NamiraConfigs [48]",
+                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [50]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -104,8 +105,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇫🇷 FR | 🔓 VLESS | @NamiraConfigs [49]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]"
+                "🇸🇬 SG | 🔒 VLESS | @NamiraConfigs [48]",
+                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [50]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -192,29 +194,73 @@
             }
         },
         {
-            "tag": "🇫🇷 FR | 🔓 VLESS | @NamiraConfigs [49]",
+            "tag": "🇸🇬 SG | 🔒 VLESS | @NamiraConfigs [48]",
             "type": "vless",
-            "server": "toolymusic.pcsfolder.ir",
-            "server_port": 14207,
-            "uuid": "3267c690-ebc5-477b-a125-ce747a25c0ac",
-            "flow": "",
-            "packet_encoding": "xudp"
-        },
-        {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
-            "type": "vless",
-            "server": "167.233.183.188",
+            "server": "154.194.12.251",
             "server_port": 443,
-            "uuid": "f2b180b3-8486-4f60-8a97-fcfb675909e7",
+            "uuid": "50414e45-4c5f-5a45-5553-872babc7e24d",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "static.108.112.28.2.clients.your-server.de",
+                "server_name": "1jzx8seluqcs.mahdiharchegani.workers.dev",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/stream/PANEL_ZEUS/872babc7e24d/loc-0",
+                "headers": {
+                    "Host": "1jzx8seluqcs.mahdiharchegani.workers.dev"
+                }
+            }
+        },
+        {
+            "tag": "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [49]",
+            "type": "vless",
+            "server": "38.114.120.4",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "cloudflare.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "random"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
+                }
+            }
+        },
+        {
+            "tag": "🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [50]",
+            "type": "vless",
+            "server": "0dbe20t.pl9.pellwick.top",
+            "server_port": 443,
+            "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "0dbe20t.pl9.pellwick.top",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM",
+                    "short_id": "a0b179dd8354b7b2"
                 }
             }
         }
