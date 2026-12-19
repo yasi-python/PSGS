@@ -1,0 +1,101 @@
+mixed-port: 7890
+allow-lan: true
+log-level: info
+external-controller: 0.0.0.0:9090
+
+dns:
+  enabled: true
+  listen: 0.0.0.0:1053
+  ipv6: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  nameserver:
+    - https://doh.pub/dns-query
+    - https://dns.alidns.com/dns-query
+  fake-ip-filter:
+    - '*.lan'
+    - '*.local'
+    - '*.msftconnecttest.com'
+    - '*.msftncsi.com'
+    - '+.pool.ntp.org'
+
+proxies: 
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [39]","type":"vless","server":"saas.sin.fan","port":2087,"uuid":"5d7b401c-78fa-4254-872e-6d42bf7e75ec","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vp2.1145678.xyz","ws-opts":{"path":"/out","headers":{"Host":"vp2.1145678.xyz"}}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [41]","type":"vless","server":"saas.sin.fan","port":2087,"uuid":"5d7b401c-78fa-4254-872e-6d42bf7e75ec","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vp3.1145678.xyz","ws-opts":{"path":"/new/comics","headers":{"Host":"vp3.1145678.xyz"}}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [42]","type":"vless","server":"saas.sin.fan","port":8443,"uuid":"5d7b401c-78fa-4254-872e-6d42bf7e75ec","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vp17.1145678.xyz","ws-opts":{"path":"/class/toolfp","headers":{"Host":"vp17.1145678.xyz"}}}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [44]","type":"vless","server":"static.54.132.13.49.clients.your-server.de","port":443,"uuid":"ec3e5b7b-820d-41ec-8a7e-04bcdb37b4df","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"static.76.111.222.5.clients.your-server.de","flow":"xtls-rprx-vision"}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [45]","type":"vless","server":"saas.sin.fan","port":443,"uuid":"5d7b401c-78fa-4254-872e-6d42bf7e75ec","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vp19.1145678.xyz","ws-opts":{"path":"/images/classify/dh","headers":{"Host":"vp19.1145678.xyz"}}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [47]","type":"vless","server":"saas.sin.fan","port":2053,"uuid":"5d7b401c-78fa-4254-872e-6d42bf7e75ec","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vp21.1145678.xyz","ws-opts":{"path":"/items/downloads","headers":{"Host":"vp21.1145678.xyz"}}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [48]","type":"vless","server":"saas.sin.fan","port":2053,"uuid":"5d7b401c-78fa-4254-872e-6d42bf7e75ec","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vp11.1145678.xyz","ws-opts":{"path":"/videos/forum","headers":{"Host":"vp11.1145678.xyz"}}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [49]","type":"vless","server":"saas.sin.fan","port":443,"uuid":"5d7b401c-78fa-4254-872e-6d42bf7e75ec","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vp19.1145678.xyz","ws-opts":{"path":"/","headers":{"Host":"vp19.1145678.xyz"}}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"saas.sin.fan","port":2096,"uuid":"5d7b401c-78fa-4254-872e-6d42bf7e75ec","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vp13.1145678.xyz","ws-opts":{"path":"/index/contentfp=chrome","headers":{"Host":"vp13.1145678.xyz"}}}
+  - {"name":"🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [52]","type":"vless","server":"foriran.captain-na.com","port":49448,"uuid":"0aee6f21-b9cc-47e4-a447-c83d0976d57c","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","reality-opts":{"public-key":"NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY","short-id":"896ca4"}}
+
+proxy-groups:
+  - name: 🚀 Proxy
+    type: select
+    proxies:
+      - ♻️ Auto
+      - 🎯 Direct
+
+  - name: ♻️ Auto
+    type: url-test
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    proxies: 
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [39]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [41]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [42]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [44]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [45]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [47]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [48]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [49]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [51]'
+      - '🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [52]'
+
+  - name: 🌍 Global Media
+    type: select
+    proxies:
+      - 🚀 Proxy
+      - ♻️ Auto
+      - 🎯 Direct
+
+  - name: 🎯 Direct
+    type: select
+    proxies:
+      - DIRECT
+
+  - name: 🛑 Ad Block
+    type: select
+    proxies:
+      - REJECT
+      - DIRECT
+
+  - name: 🐟 Fallback
+    type: select
+    proxies:
+      - 🚀 Proxy
+      - 🎯 Direct
+
+rules:
+  - DOMAIN-KEYWORD,adservice,🛑 Ad Block
+  - DOMAIN-SUFFIX,googlesyndication.com,🛑 Ad Block
+  - DOMAIN-SUFFIX,netflix.com,🌍 Global Media
+  - DOMAIN-SUFFIX,nflxvideo.net,🌍 Global Media
+  - DOMAIN-SUFFIX,disneyplus.com,🌍 Global Media
+  - DOMAIN-KEYWORD,youtube,🌍 Global Media
+  - DOMAIN-SUFFIX,t.me,🚀 Proxy
+  - DOMAIN-SUFFIX,telegram.org,🚀 Proxy
+  - DOMAIN-SUFFIX,openai.com,🚀 Proxy
+  - DOMAIN-SUFFIX,lan,🎯 Direct
+  - DOMAIN-SUFFIX,local,🎯 Direct
+  - IP-CIDR,127.0.0.0/8,🎯 Direct,no-resolve
+  - IP-CIDR,192.168.0.0/16,🎯 Direct,no-resolve
+  - IP-CIDR,10.0.0.0/8,🎯 Direct,no-resolve
+  - IP-CIDR,172.16.0.0/12,🎯 Direct,no-resolve
+  - GEOIP,IR,🎯 Direct
+  - MATCH,🐟 Fallback

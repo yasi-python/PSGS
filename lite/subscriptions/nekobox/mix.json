@@ -78,8 +78,8 @@
                 "auto",
                 "direct",
                 "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [52]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [52]",
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -88,8 +88,8 @@
             "interval": "10m",
             "outbounds": [
                 "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [52]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]"
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [52]",
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -107,14 +107,14 @@
         {
             "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
             "type": "vless",
-            "server": "162.159.152.4",
-            "server_port": 443,
-            "uuid": "f2a73750-3087-48ff-a763-1348c15dce68",
+            "server": "saas.sin.fan",
+            "server_port": 2096,
+            "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "rayan-007.maxima.dpdns.org",
+                "server_name": "vp13.1145678.xyz",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -123,48 +123,23 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/XIXVPN?ed=2560",
+                "path": "/index/contentfp=chrome",
                 "headers": {
-                    "Host": "rayan-007.maxima.dpdns.org"
+                    "Host": "vp13.1145678.xyz"
                 }
             }
         },
         {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [52]",
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [52]",
             "type": "vless",
-            "server": "104.26.14.111",
-            "server_port": 2083,
-            "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-            "flow": "",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "site.check-looks.space",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/?TELEGRAM--@MTMVPN--@MTMVPN--@mtmvpn--@MTMVPN?ed=512",
-                "headers": {
-                    "Host": "site.check-looks.space"
-                }
-            }
-        },
-        {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [53]",
-            "type": "vless",
-            "server": "111.235.151.188",
-            "server_port": 49359,
-            "uuid": "6ea2dca9-fbfd-44bc-b66a-1892163a8d39",
+            "server": "foriran.captain-na.com",
+            "server_port": 49448,
+            "uuid": "0aee6f21-b9cc-47e4-a447-c83d0976d57c",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "snapp.ir",
+                "server_name": "www.cloudflare.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -172,8 +147,33 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "qge9A3sHcA5PPaHijmnXcnN4DYrtQQN6s2E7Xt4pL0U",
-                    "short_id": "f77b18e2eb71f098"
+                    "public_key": "NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY",
+                    "short_id": "896ca4"
+                }
+            }
+        },
+        {
+            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [53]",
+            "type": "vless",
+            "server": "104.17.167.185",
+            "server_port": 2083,
+            "uuid": "7b102311-43fd-4e8f-877e-8090623c101d",
+            "flow": "",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "vp21.cc.cd",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/",
+                "headers": {
+                    "Host": "vp21.cc.cd"
                 }
             }
         }
