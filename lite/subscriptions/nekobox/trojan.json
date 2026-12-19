@@ -80,8 +80,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]",
-                "🇷🇴 RO | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -92,8 +91,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]",
-                "🇷🇴 RO | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -184,50 +182,11 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]",
-            "type": "vless",
-            "server": "64.204.147.16",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "cloudflare.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
-                }
-            }
-        },
-        {
-            "tag": "🇷🇴 RO | 🔒 VLESS | @NamiraConfigs [52]",
-            "type": "vless",
-            "server": "79.108.166.145",
-            "server_port": 443,
-            "uuid": "a11fcb74-7ad3-5f29-acb0-d8d86e927572",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "gateway.icloud.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "4UVIdEjl3Ci7XpCcdaBn3MErnTD3-8Jp5_d-dGlLZ2Y",
-                    "short_id": "09eec59cd6cf3fd1"
-                }
-            }
+            "tag": "🇫🇷 FR | 🔒 TROJAN | @NamiraConfigs [51]",
+            "type": "trojan",
+            "server": "panel.jeprost.ir",
+            "server_port": 2097,
+            "password": "cfb74f9becd54d4782e21dfe7c02b320"
         }
     ],
     "route": {
