@@ -23,7 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"91.98.98.152","port":443,"uuid":"e3861ee2-1512-496c-bd5f-c49ca2608776","tls":true,"network":"tcp","client-fingerprint":null,"udp":true,"servername":"www.asus.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk","short-id":"158e0d07275f5969"}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"104.17.157.48","port":2083,"uuid":"bd6c11e0-0233-4fb1-ba97-8d5f16d7155f","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"site.check-looks.space","ws-opts":{"path":"/?TELEGRAM--------?ed=2560a","headers":{"Host":"site.check-looks.space"}}}
+  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [52]","type":"vless","server":"104.26.14.111","port":2083,"uuid":"bd6c11e0-0233-4fb1-ba97-8d5f16d7155f","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"site.check-looks.space","ws-opts":{"path":"/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET","headers":{"Host":"site.check-looks.space"}}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [51]'
+      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [52]'
 
   - name: 🌍 Global Media
     type: select
