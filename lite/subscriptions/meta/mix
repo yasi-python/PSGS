@@ -23,9 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🚩 CF | 🔒 VLESS | @NamiraConfigs [49]","type":"vless","server":"saas.sin.fan","port":443,"uuid":"5d7b401c-78fa-4254-872e-6d42bf7e75ec","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"vp22.1145678.xyz","ws-opts":{"path":"/m/club/seasons","headers":{"Host":"vp22.1145678.xyz"}}}
-  - {"name":"🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"185.164.175.52","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
-  - {"name":"🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"185.164.175.115","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
+  - {"name":"🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [48]","type":"vless","server":"ger5-web.onlineblog.ir","port":40018,"uuid":"9d2a0f2e-f021-47da-b5ed-f64ad241c06f","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -39,9 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🚩 CF | 🔒 VLESS | @NamiraConfigs [49]'
-      - '🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [50]'
-      - '🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [51]'
+      - '🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [48]'
 
   - name: 🌍 Global Media
     type: select
