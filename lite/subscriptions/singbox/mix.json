@@ -90,7 +90,7 @@
                 "auto",
                 "direct",
                 "🚩 CF | 🔒 VLESS | @NamiraConfigs [49]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
                 "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
@@ -100,7 +100,7 @@
             "interval": "10m",
             "outbounds": [
                 "🚩 CF | 🔒 VLESS | @NamiraConfigs [49]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
                 "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "auto",
@@ -131,46 +131,46 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/index/contentfp=chrome",
+                "path": "/",
                 "headers": {
                     "Host": "vp13.1145678.xyz"
                 }
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [50]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
             "type": "vless",
-            "server": "foriran.captain-na.com",
-            "server_port": 49448,
-            "uuid": "0aee6f21-b9cc-47e4-a447-c83d0976d57c",
+            "server": "91.98.98.152",
+            "server_port": 443,
+            "uuid": "e3861ee2-1512-496c-bd5f-c49ca2608776",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "www.asus.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": null
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY",
-                    "short_id": "896ca4"
+                    "public_key": "GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk",
+                    "short_id": "158e0d07275f5969"
                 }
             }
         },
         {
             "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
             "type": "vless",
-            "server": "104.17.167.185",
-            "server_port": 2083,
-            "uuid": "7b102311-43fd-4e8f-877e-8090623c101d",
+            "server": "saas.sin.fan",
+            "server_port": 2087,
+            "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "vp21.cc.cd",
+                "server_name": "vp2.1145678.xyz",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -179,9 +179,9 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/",
+                "path": "/out",
                 "headers": {
-                    "Host": "vp21.cc.cd"
+                    "Host": "vp2.1145678.xyz"
                 }
             }
         }

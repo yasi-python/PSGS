@@ -93,7 +93,7 @@
                 "جاویدشاه",
                 "KingRezaPahlavi",
                 "🚩 CF | 🔒 VLESS | @NamiraConfigs [49]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [50]"
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -105,7 +105,7 @@
                 "جاویدشاه",
                 "KingRezaPahlavi",
                 "🚩 CF | 🔒 VLESS | @NamiraConfigs [49]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [50]"
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -210,32 +210,34 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/index/contentfp=chrome",
+                "path": "/",
                 "headers": {
                     "Host": "vp13.1145678.xyz"
                 }
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [50]",
+            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
             "type": "vless",
-            "server": "foriran.captain-na.com",
-            "server_port": 49448,
-            "uuid": "0aee6f21-b9cc-47e4-a447-c83d0976d57c",
-            "flow": "xtls-rprx-vision",
+            "server": "saas.sin.fan",
+            "server_port": 2087,
+            "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
+            "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.cloudflare.com",
+                "server_name": "vp2.1145678.xyz",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY",
-                    "short_id": "896ca4"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/out",
+                "headers": {
+                    "Host": "vp2.1145678.xyz"
                 }
             }
         }
