@@ -23,8 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [40]","type":"vless","server":"ba59b8x.nl9.hopnode.icu","port":443,"uuid":"1921f41b-3860-4a73-93c1-2d89e7b44b0b","tls":true,"network":"xhttp","client-fingerprint":"firefox","udp":true,"servername":"ba59b8x.nl9.hopnode.icu","reality-opts":{"public-key":"9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18","short-id":"316b961d2852d759"}}
-  - {"name":"🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [47]","type":"vless","server":"alderport.top","port":443,"uuid":"a8d9ce03-e8c8-41ce-a7f6-e3dfb4b54098","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"alderport.top","flow":"xtls-rprx-vision","reality-opts":{"public-key":"r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs","short-id":"a8"}}
+  - {"name":"🚩 CF | 🔓 TROJAN | @NamiraConfigs [47]","type":"trojan","server":"104.26.5.57","port":443,"password":"bpb-trojan","skip-cert-verify":false}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,8 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇮🇹 IT | 🔒 VLESS | @NamiraConfigs [40]'
-      - '🇷🇺 RU | 🔒 VLESS | @NamiraConfigs [47]'
+      - '🚩 CF | 🔓 TROJAN | @NamiraConfigs [47]'
 
   - name: 🌍 Global Media
     type: select
