@@ -23,9 +23,9 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [50]","type":"vless","server":"Pasarguard.panelstan.ir","port":8080,"uuid":"9fffa9df-ac75-4a15-be1e-fbd07b2d8506","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
-  - {"name":"🇮🇷 IR | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"nl1.nllnroute.xyz","port":444,"uuid":"fa22ee22-8b3a-46c5-82fe-19663b011fab","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.samsung.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"5tVqCHMLvCTGZ_rw01CjvnSFkiKpzX4yWDJB20F99xc","short-id":"e53438b61c922d66"}}
-  - {"name":"🇫🇮 FI | 🔓 VLESS | @NamiraConfigs [52]","type":"vless","server":"bgs1.PRinT88.iR","port":80,"uuid":"9894d082-08ec-4689-a0ad-4922dfc82d49","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
+  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"153.56.229.45","port":443,"uuid":"e3a5bf36-5607-4fc7-bd56-a11d335e204b","tls":true,"network":"grpc","client-fingerprint":null,"udp":true,"servername":"fcbda2g.ch1.h1clayd.click","grpc-opts":{"grpc-service-name":"e5095a920705"},"reality-opts":{"public-key":"4-wFukWF_9gseyS__CzzRXpnMDXFQUVUGoMVzipFQjk","short-id":"382b3627f689eb99"}}
+  - {"name":"🇺🇸 US | 🔒 VLESS | @NamiraConfigs [52]","type":"vless","server":"38.125.120.177","port":443,"uuid":"58c71bfc-ec29-4b4a-b255-b32d9bc4b125","tls":true,"network":"tcp","client-fingerprint":"safari","udp":true,"servername":"www.apple.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8","short-id":"472c65f5eb2cec18"}}
+  - {"name":"🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [53]","type":"vless","server":"178.95.224.7","port":52014,"uuid":"652c1a22-1b2a-42f0-8b01-16de5ca99da3","tls":true,"network":"tcp","client-fingerprint":null,"udp":true,"servername":"cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s","short-id":"d4b7e8c1a9f2b3e5"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -39,9 +39,9 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [50]'
-      - '🇮🇷 IR | 🔒 VLESS | @NamiraConfigs [51]'
-      - '🇫🇮 FI | 🔓 VLESS | @NamiraConfigs [52]'
+      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]'
+      - '🇺🇸 US | 🔒 VLESS | @NamiraConfigs [52]'
+      - '🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [53]'
 
   - name: 🌍 Global Media
     type: select

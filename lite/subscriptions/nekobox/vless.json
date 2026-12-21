@@ -80,9 +80,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [50]",
-                "🇮🇷 IR | 🔒 VLESS | @NamiraConfigs [51]",
-                "🇫🇮 FI | 🔓 VLESS | @NamiraConfigs [52]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]",
+                "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [52]",
+                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -93,9 +93,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [50]",
-                "🇮🇷 IR | 🔒 VLESS | @NamiraConfigs [51]",
-                "🇫🇮 FI | 🔓 VLESS | @NamiraConfigs [52]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]",
+                "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [52]",
+                "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [53]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -186,45 +186,77 @@
             }
         },
         {
-            "tag": "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [50]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]",
             "type": "vless",
-            "server": "Pasarguard.panelstan.ir",
-            "server_port": 8080,
-            "uuid": "9fffa9df-ac75-4a15-be1e-fbd07b2d8506",
-            "flow": "",
-            "packet_encoding": "xudp"
-        },
-        {
-            "tag": "🇮🇷 IR | 🔒 VLESS | @NamiraConfigs [51]",
-            "type": "vless",
-            "server": "nl1.nllnroute.xyz",
-            "server_port": 444,
-            "uuid": "fa22ee22-8b3a-46c5-82fe-19663b011fab",
+            "server": "153.56.229.45",
+            "server_port": 443,
+            "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.samsung.com",
+                "server_name": "fcbda2g.ch1.h1clayd.click",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": null
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "5tVqCHMLvCTGZ_rw01CjvnSFkiKpzX4yWDJB20F99xc",
-                    "short_id": "e53438b61c922d66"
+                    "public_key": "4-wFukWF_9gseyS__CzzRXpnMDXFQUVUGoMVzipFQjk",
+                    "short_id": "382b3627f689eb99"
+                }
+            },
+            "transport": {
+                "type": "grpc",
+                "service_name": "e5095a920705"
+            }
+        },
+        {
+            "tag": "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [52]",
+            "type": "vless",
+            "server": "38.125.120.177",
+            "server_port": 443,
+            "uuid": "58c71bfc-ec29-4b4a-b255-b32d9bc4b125",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.apple.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "safari"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "LgR1YOZUolFwgJp_c3lUldgcriz9W0-7bwiC0o_owl8",
+                    "short_id": "472c65f5eb2cec18"
                 }
             }
         },
         {
-            "tag": "🇫🇮 FI | 🔓 VLESS | @NamiraConfigs [52]",
+            "tag": "🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [53]",
             "type": "vless",
-            "server": "bgs1.PRinT88.iR",
-            "server_port": 80,
-            "uuid": "9894d082-08ec-4689-a0ad-4922dfc82d49",
-            "flow": "",
-            "packet_encoding": "xudp"
+            "server": "178.95.224.7",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "cloudflare.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": null
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
+                }
+            }
         }
     ],
     "route": {
