@@ -77,9 +77,9 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🇭🇺 HU | 🔒 VLESS | @NamiraConfigs [49]",
-                "🇫🇮 FI | 🔓 VLESS | @NamiraConfigs [50]",
-                "❔ XX | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [50]",
+                "🇮🇷 IR | 🔒 VLESS | @NamiraConfigs [51]",
+                "🇫🇮 FI | 🔓 VLESS | @NamiraConfigs [52]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -87,9 +87,9 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🇭🇺 HU | 🔒 VLESS | @NamiraConfigs [49]",
-                "🇫🇮 FI | 🔓 VLESS | @NamiraConfigs [50]",
-                "❔ XX | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [50]",
+                "🇮🇷 IR | 🔒 VLESS | @NamiraConfigs [51]",
+                "🇫🇮 FI | 🔓 VLESS | @NamiraConfigs [52]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -105,43 +105,20 @@
             "type": "direct"
         },
         {
-            "tag": "🇭🇺 HU | 🔒 VLESS | @NamiraConfigs [49]",
+            "tag": "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [50]",
             "type": "vless",
-            "server": "87.229.35.16",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "cloudflare.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "random"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
-                }
-            }
-        },
-        {
-            "tag": "🇫🇮 FI | 🔓 VLESS | @NamiraConfigs [50]",
-            "type": "vless",
-            "server": "mds11.PRinT88.iR",
-            "server_port": 80,
-            "uuid": "9894d082-08ec-4689-a0ad-4922dfc82d49",
+            "server": "Pasarguard.panelstan.ir",
+            "server_port": 8080,
+            "uuid": "9fffa9df-ac75-4a15-be1e-fbd07b2d8506",
             "flow": "",
             "packet_encoding": "xudp"
         },
         {
-            "tag": "❔ XX | 🔒 VLESS | @NamiraConfigs [51]",
+            "tag": "🇮🇷 IR | 🔒 VLESS | @NamiraConfigs [51]",
             "type": "vless",
-            "server": "panel.jeprost.ir",
-            "server_port": 2083,
-            "uuid": "6dd7b6ac-7c58-4435-8dd1-41d6e18680bb",
+            "server": "nl1.nllnroute.xyz",
+            "server_port": 444,
+            "uuid": "fa22ee22-8b3a-46c5-82fe-19663b011fab",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
@@ -154,10 +131,19 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8",
-                    "short_id": "c1"
+                    "public_key": "5tVqCHMLvCTGZ_rw01CjvnSFkiKpzX4yWDJB20F99xc",
+                    "short_id": "e53438b61c922d66"
                 }
             }
+        },
+        {
+            "tag": "🇫🇮 FI | 🔓 VLESS | @NamiraConfigs [52]",
+            "type": "vless",
+            "server": "bgs1.PRinT88.iR",
+            "server_port": 80,
+            "uuid": "9894d082-08ec-4689-a0ad-4922dfc82d49",
+            "flow": "",
+            "packet_encoding": "xudp"
         }
     ],
     "route": {
