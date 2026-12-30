@@ -23,7 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]","type":"vless","server":"voucherportal.cleanfoodshop.org","port":443,"uuid":"adbd32cd-5086-413b-bb93-66b01ac33f7c","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"voucherportal.cleanfoodshop.org","ws-opts":{"path":"/media/ws/","headers":{"Host":"voucherportal.cleanfoodshop.org"}}}
+  - {"name":"🇺🇸 US | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"ZELVOX.up.railway.app","port":443,"uuid":"288ef73b-3490-487a-a59a-f872908bde96","tls":true,"network":"ws","client-fingerprint":"chrome","udp":true,"servername":"jinx-production-96436bcd.up.railway.app","ws-opts":{"path":"/stream/289e698e-ba46-42e9-a8e2-4e06490368d2?ed=2560","headers":{"Host":"jinx-production-96436bcd.up.railway.app"}}}
+  - {"name":"🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [52]","type":"vless","server":"tr.subscriptionservice.ir","port":8443,"uuid":"1f34b473-d499-486b-ab48-a8eb31c9b03f","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]'
+      - '🇺🇸 US | 🔒 VLESS | @NamiraConfigs [51]'
+      - '🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [52]'
 
   - name: 🌍 Global Media
     type: select
