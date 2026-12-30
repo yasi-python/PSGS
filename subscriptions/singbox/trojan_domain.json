@@ -92,8 +92,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 TROJAN | @NamiraConfigs [39]",
-                "🚩 CF | 🔒 TROJAN | @NamiraConfigs [40]"
+                "🚩 CF | 🔒 TROJAN | @NamiraConfigs [40]",
+                "🚩 CF | 🔒 TROJAN | @NamiraConfigs [44]",
+                "🚩 CF | 🔒 TROJAN | @NamiraConfigs [45]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -104,8 +105,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 TROJAN | @NamiraConfigs [39]",
-                "🚩 CF | 🔒 TROJAN | @NamiraConfigs [40]"
+                "🚩 CF | 🔒 TROJAN | @NamiraConfigs [40]",
+                "🚩 CF | 🔒 TROJAN | @NamiraConfigs [44]",
+                "🚩 CF | 🔒 TROJAN | @NamiraConfigs [45]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -192,7 +194,30 @@
             }
         },
         {
-            "tag": "🚩 CF | 🔒 TROJAN | @NamiraConfigs [39]",
+            "tag": "🚩 CF | 🔒 TROJAN | @NamiraConfigs [40]",
+            "type": "trojan",
+            "server": "http.dev",
+            "server_port": 443,
+            "password": "01bb2e90-b0a3-8fea-2e5e-111cea1e3e7a",
+            "tls": {
+                "enabled": true,
+                "server_name": "d1.charlie4871.workers.dev",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/eyJqdW5rIjoicldPWDJWSXdWbHciLCJwcm90b2NvbCI6InRyIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W10sInJlbGF5SWR4IjoxfQ==",
+                "headers": {
+                    "Host": "d1.charlie4871.workers.dev"
+                }
+            }
+        },
+        {
+            "tag": "🚩 CF | 🔒 TROJAN | @NamiraConfigs [44]",
             "type": "trojan",
             "server": "http.dev",
             "server_port": 443,
@@ -215,7 +240,7 @@
             }
         },
         {
-            "tag": "🚩 CF | 🔒 TROJAN | @NamiraConfigs [40]",
+            "tag": "🚩 CF | 🔒 TROJAN | @NamiraConfigs [45]",
             "type": "trojan",
             "server": "http.dev",
             "server_port": 443,

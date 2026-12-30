@@ -92,9 +92,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [50]",
-                "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [51]",
-                "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [52]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [52]",
+                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -105,9 +105,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [50]",
-                "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [51]",
-                "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [52]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [52]",
+                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -194,61 +194,73 @@
             }
         },
         {
-            "tag": "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [50]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
             "type": "vless",
-            "server": "151.247.88.25",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "server": "grq2.sublinkplas.ir",
+            "server_port": 64361,
+            "uuid": "00928c75-ce46-41a1-9cab-eab6e7908916",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "cloudflare.com",
+                "server_name": "play.google.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "random"
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
+                    "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
+                    "short_id": "8101b9ba16eb77c7"
                 }
             }
         },
         {
-            "tag": "🇺🇸 US | 🔒 VLESS | @NamiraConfigs [51]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [52]",
             "type": "vless",
-            "server": "ZELVOX.up.railway.app",
+            "server": "edge.arashdarbedar.ir",
             "server_port": 443,
-            "uuid": "288ef73b-3490-487a-a59a-f872908bde96",
-            "flow": "",
+            "uuid": "f31be4f5-9ecd-4dc2-878a-6bbb37b755f4",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "jinx-production-96436bcd.up.railway.app",
+                "server_name": "www.cloudflare.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
-                }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/stream/289e698e-ba46-42e9-a8e2-4e06490368d2?ed=2560",
-                "headers": {
-                    "Host": "jinx-production-96436bcd.up.railway.app"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "OnofU9Za_jTie9KUW1KwOL_foZm2V_-0Y2cbv0JIzSI",
+                    "short_id": "d307b2"
                 }
             }
         },
         {
-            "tag": "🇹🇷 TR | 🔓 VLESS | @NamiraConfigs [52]",
+            "tag": "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [51]",
             "type": "vless",
-            "server": "tr.subscriptionservice.ir",
-            "server_port": 8443,
-            "uuid": "1f34b473-d499-486b-ab48-a8eb31c9b03f",
-            "flow": "",
-            "packet_encoding": "xudp"
+            "server": "144.31.179.112",
+            "server_port": 2053,
+            "uuid": "3be8be9d-5afc-481b-966f-ab683914ce59",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.samsung.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y",
+                    "short_id": "cc981b746a300649"
+                }
+            }
         }
     ],
     "route": {
