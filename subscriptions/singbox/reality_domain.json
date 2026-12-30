@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgVFJPSkFO
+//profile-title: base64:UFNHIHwgUkVBTElUWV9ET01BSU4=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -92,7 +92,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔓 TROJAN | @NamiraConfigs [47]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [41]",
+                "❔ XX | 🔒 VLESS | @NamiraConfigs [46]",
+                "❔ XX | 🔒 VLESS | @NamiraConfigs [47]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +105,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔓 TROJAN | @NamiraConfigs [47]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [41]",
+                "❔ XX | 🔒 VLESS | @NamiraConfigs [46]",
+                "❔ XX | 🔒 VLESS | @NamiraConfigs [47]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,25 +194,71 @@
             }
         },
         {
-            "tag": "🚩 CF | 🔓 TROJAN | @NamiraConfigs [47]",
-            "type": "trojan",
-            "server": "104.26.5.57",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [41]",
+            "type": "vless",
+            "server": "www.pexqelo.ir",
             "server_port": 443,
-            "password": "bpb-trojan",
+            "uuid": "d139796d-1b84-47c7-92cf-55735901c31f",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "kargar001.pages.dev",
+                "server_name": "opensuse.org",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "EMMr7Eqwy3wpgbatnOaAmym5Tm4nXyJlC83iVvCadmk",
+                    "short_id": "f3f00787a8b3f471"
                 }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/tr",
-                "headers": {
-                    "Host": "kargar001.pages.dev"
+            }
+        },
+        {
+            "tag": "❔ XX | 🔒 VLESS | @NamiraConfigs [46]",
+            "type": "vless",
+            "server": "leviko-fr6066.shopingggg.ir",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "cloudflare.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": null
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
+                }
+            }
+        },
+        {
+            "tag": "❔ XX | 🔒 VLESS | @NamiraConfigs [47]",
+            "type": "vless",
+            "server": "leviko-it2833.shopingggg.ir",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "cloudflare.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "random"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
                 }
             }
         }
