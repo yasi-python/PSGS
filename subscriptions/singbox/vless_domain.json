@@ -92,12 +92,12 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [43]",
-                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [45]",
+                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [38]",
                 "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [46]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [47]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [48]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [48]",
+                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -108,12 +108,12 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [43]",
-                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [45]",
+                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [38]",
                 "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [46]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [47]",
-                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [48]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [48]",
+                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -200,7 +200,25 @@
             }
         },
         {
-            "tag": "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [43]",
+            "tag": "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [38]",
+            "type": "vless",
+            "server": "drdrqex.omegagr.online",
+            "server_port": 8443,
+            "uuid": "2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e",
+            "flow": "",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "drdrqex.omegagr.online",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            }
+        },
+        {
+            "tag": "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [46]",
             "type": "vless",
             "server": "leviko-fr5739.shopingggg.ir",
             "server_port": 52014,
@@ -223,7 +241,7 @@
             }
         },
         {
-            "tag": "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [45]",
+            "tag": "🇸🇪 SE | 🔒 VLESS | @NamiraConfigs [48]",
             "type": "vless",
             "server": "leviko-se0632.shopingggg.ir",
             "server_port": 443,
@@ -248,7 +266,7 @@
             }
         },
         {
-            "tag": "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [46]",
+            "tag": "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [49]",
             "type": "vless",
             "server": "leviko-fr2744.shopingggg.ir",
             "server_port": 52014,
@@ -271,7 +289,7 @@
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [47]",
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [50]",
             "type": "vless",
             "server": "amer.4x0.ir",
             "server_port": 443,
@@ -289,7 +307,7 @@
             }
         },
         {
-            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [48]",
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [51]",
             "type": "vless",
             "server": "leviko-nl3087.shopingggg.ir",
             "server_port": 8443,
@@ -308,29 +326,6 @@
                     "enabled": true,
                     "public_key": "ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE",
                     "short_id": "d81829213f791f06"
-                }
-            }
-        },
-        {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]",
-            "type": "vless",
-            "server": "pnldir.connectads.ir",
-            "server_port": 2054,
-            "uuid": "37d5517c-c793-4d5b-a0d4-52b7f0fc3d56",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.microsoft.com",
-                "insecure": true,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "urYWV1N_c9XDL_B6Ji2sGJcDsOtBlTR_gsIlL5DYYVE",
-                    "short_id": "c3d4e5f6"
                 }
             }
         }
