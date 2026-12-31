@@ -23,8 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]","type":"vless","server":"pnldir.connectads.ir","port":2089,"uuid":"37d5517c-c793-4d5b-a0d4-52b7f0fc3d56","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.apple.com","reality-opts":{"public-key":"W0A9iauLYjm7HQDPBG0HyAkWIZ45vZiSMKbkOhwr5xQ","short-id":"f6a7b8c9"}}
-  - {"name":"🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [52]","type":"vless","server":"tre.cryo-networks.com","port":80,"uuid":"e46e5fdb-6694-4e0a-8113-19af0294b17e","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true}
+  - {"name":"🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [51]","type":"vless","server":"powerbank.doccity.ir","port":443,"uuid":"af88bedf-98c9-4b67-a250-4b75160088b7","tls":false,"network":"tcp","client-fingerprint":"chrome","udp":true,"flow":"xtls-rprx-vision"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,8 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]'
-      - '🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [52]'
+      - '🇩🇪 DE | 🔓 VLESS | @NamiraConfigs [51]'
 
   - name: 🌍 Global Media
     type: select

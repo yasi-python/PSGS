@@ -92,7 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [50]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +104,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [50]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,25 +192,48 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]",
+            "tag": "🇹🇷 TR | 🔒 VLESS | @NamiraConfigs [49]",
             "type": "vless",
-            "server": "pnldir.connectads.ir",
-            "server_port": 2089,
-            "uuid": "37d5517c-c793-4d5b-a0d4-52b7f0fc3d56",
+            "server": "trn33.mobileemdad.top",
+            "server_port": 443,
+            "uuid": "e46e5fdb-6694-4e0a-8113-19af0294b17e",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.apple.com",
+                "server_name": "delivery.mp.microsoft.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "chrome"
+                    "fingerprint": "ios"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "W0A9iauLYjm7HQDPBG0HyAkWIZ45vZiSMKbkOhwr5xQ",
-                    "short_id": "f6a7b8c9"
+                    "public_key": "PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ",
+                    "short_id": "e8f4426268c05621"
+                }
+            }
+        },
+        {
+            "tag": "🇳🇱 NL | 🔒 VLESS | @NamiraConfigs [50]",
+            "type": "vless",
+            "server": "install.bexmal.ir",
+            "server_port": 8080,
+            "uuid": "5fc42ee9-d9ac-8f9e-424a-1ab5fad8e503",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "tgju.org",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis",
+                    "short_id": "9aedd2b94769"
                 }
             }
         }

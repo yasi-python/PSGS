@@ -23,8 +23,9 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name":"🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [39]","type":"vless","server":"2.26.188.103","port":443,"uuid":"676629d1-9460-438c-84e7-485d40e42d6f","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"2.26.188.103","flow":"xtls-rprx-vision","reality-opts":{"public-key":"OlfVge496oNJdgvlx_8kxCKKRx-qkw5zb_9hkGF9DRw","short-id":"df85dbaa77bc23f4"}}
-  - {"name":"🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [41]","type":"vless","server":"146.59.83.117","port":443,"uuid":"b6f58039-8538-48b1-ba0a-d1a9d535d3a3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"I-GjSqEth-kfU_GqsnsKG51ZmnzGJL8-6ix2HMYmpAg","short-id":"b36c088eb2"}}
+  - {"name":"🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [42]","type":"vless","server":"57.128.159.177","port":443,"uuid":"0574bf4a-8d71-4eb0-898c-e0505d2bcd06","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"ZxEUAHeyhwAY6Pd_mYrDmXvLLpIWYrDreKMRoEa6A3k","short-id":"91caff7495c0"}}
+  - {"name":"🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [43]","type":"vless","server":"2.26.188.103","port":443,"uuid":"676629d1-9460-438c-84e7-485d40e42d6f","tls":true,"network":"tcp","client-fingerprint":"firefox","udp":true,"servername":"2.26.188.103","flow":"xtls-rprx-vision","reality-opts":{"public-key":"OlfVge496oNJdgvlx_8kxCKKRx-qkw5zb_9hkGF9DRw","short-id":"df85dbaa77bc23f4"}}
+  - {"name":"🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [45]","type":"vless","server":"146.59.83.117","port":443,"uuid":"b6f58039-8538-48b1-ba0a-d1a9d535d3a3","tls":true,"network":"tcp","client-fingerprint":"chrome","udp":true,"servername":"www.cloudflare.com","flow":"xtls-rprx-vision","reality-opts":{"public-key":"I-GjSqEth-kfU_GqsnsKG51ZmnzGJL8-6ix2HMYmpAg","short-id":"b36c088eb2"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,8 +39,9 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [39]'
-      - '🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [41]'
+      - '🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [42]'
+      - '🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [43]'
+      - '🇵🇱 PL | 🔒 VLESS | @NamiraConfigs [45]'
 
   - name: 🌍 Global Media
     type: select
