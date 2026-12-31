@@ -9,14 +9,13 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-🚩 CF | 🔒 TROJAN | @NamiraConfigs [40] = trojan, http.dev, 443, password = 01bb2e90-b0a3-8fea-2e5e-111cea1e3e7a, skip-cert-verify = false
-🚩 CF | 🔒 TROJAN | @NamiraConfigs [44] = trojan, http.dev, 443, password = 01bb2e90-b0a3-8fea-2e5e-111cea1e3e7a, skip-cert-verify = false
-🚩 CF | 🔒 TROJAN | @NamiraConfigs [45] = trojan, http.dev, 443, password = 01bb2e90-b0a3-8fea-2e5e-111cea1e3e7a, skip-cert-verify = false
+🚩 CF | 🔒 TROJAN | @NamiraConfigs [49] = trojan, http.dev, 443, password = 01bb2e90-b0a3-8fea-2e5e-111cea1e3e7a, skip-cert-verify = false
+🚩 CF | 🔒 TROJAN | @NamiraConfigs [53] = trojan, http.dev, 443, password = 01bb2e90-b0a3-8fea-2e5e-111cea1e3e7a, skip-cert-verify = false
 
 [Proxy Group]
-PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🚩 CF | 🔒 TROJAN | @NamiraConfigs [40], 🚩 CF | 🔒 TROJAN | @NamiraConfigs [44], 🚩 CF | 🔒 TROJAN | @NamiraConfigs [45]
-PSG-AUTO = url-test, 🚩 CF | 🔒 TROJAN | @NamiraConfigs [40], 🚩 CF | 🔒 TROJAN | @NamiraConfigs [44], 🚩 CF | 🔒 TROJAN | @NamiraConfigs [45]
-PSG-FALLBACK = fallback, 🚩 CF | 🔒 TROJAN | @NamiraConfigs [40], 🚩 CF | 🔒 TROJAN | @NamiraConfigs [44], 🚩 CF | 🔒 TROJAN | @NamiraConfigs [45]
+PSG-MANUAL = select, PSG-AUTO, PSG-FALLBACK, 🚩 CF | 🔒 TROJAN | @NamiraConfigs [49], 🚩 CF | 🔒 TROJAN | @NamiraConfigs [53]
+PSG-AUTO = url-test, 🚩 CF | 🔒 TROJAN | @NamiraConfigs [49], 🚩 CF | 🔒 TROJAN | @NamiraConfigs [53]
+PSG-FALLBACK = fallback, 🚩 CF | 🔒 TROJAN | @NamiraConfigs [49], 🚩 CF | 🔒 TROJAN | @NamiraConfigs [53]
 
 [Rule]
 GEOIP,IR,DIRECT

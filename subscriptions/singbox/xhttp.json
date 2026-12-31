@@ -92,7 +92,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [46]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [42]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +104,8 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [46]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [42]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,25 +192,43 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [46]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [40]",
             "type": "vless",
-            "server": "afshin.daltoonserver.ir",
-            "server_port": 8989,
-            "uuid": "78ba9962-c7cb-441e-80a9-8e808b35ece3",
+            "server": "kala.fortresshost.ir",
+            "server_port": 443,
+            "uuid": "e09c2ee4-ccec-47b9-fe5c-9d3a3de10a8a",
+            "flow": "",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "kala.fortresshost.ir",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                }
+            }
+        },
+        {
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [42]",
+            "type": "vless",
+            "server": "gr.itgyounes.ir",
+            "server_port": 8443,
+            "uuid": "c582a609-3efe-4248-8463-dd77da35ed33",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "s6-sms-cdn.ecom-stg.samsung.con",
+                "server_name": "dl.google.com",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "firefox"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "5DVeaUVfUfD6bRT6pMDiRa70i6m1NrNp8tFNS9xf4yo",
-                    "short_id": "bd"
+                    "public_key": "15aBBZSH0zgEHpnhvTqnjx7C1dpvQVN2QwhHHH0emQg",
+                    "short_id": "50ddd77fb89994c7"
                 }
             }
         }
