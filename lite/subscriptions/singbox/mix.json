@@ -89,9 +89,9 @@
             "outbounds": [
                 "auto",
                 "direct",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [50]",
-                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [51]",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -99,9 +99,9 @@
         {
             "interval": "10m",
             "outbounds": [
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [50]",
-                "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [51]",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [52]"
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
+                "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -113,55 +113,48 @@
             "type": "direct"
         },
         {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [50]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]",
             "type": "vless",
-            "server": "ld.235231.xyz",
-            "server_port": 443,
-            "uuid": "65d3f9b3-d289-4a8e-9c87-90bba156de30",
+            "server": "host.taghvimtime.ir",
+            "server_port": 8443,
+            "uuid": "501dd094-eb7e-4c52-9457-04333cc04744",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "ld.235231.xyz",
+                "server_name": "host.taghvimtime.ir",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
                 }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/",
-                "headers": {
-                    "Host": "ld.235231.xyz"
-                }
             }
         },
         {
-            "tag": "🇬🇧 GB | 🔒 VLESS | @NamiraConfigs [51]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
             "type": "vless",
-            "server": "leviko-gb5946.shopingggg.ir",
-            "server_port": 52014,
-            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+            "server": "s.tu3pars.ir",
+            "server_port": 42094,
+            "uuid": "83915f41-d3ae-4ce3-b6be-314e2929e551",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "cloudflare.com",
+                "server_name": "www.goo.gl",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "random"
+                    "fingerprint": "chrome"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-                    "short_id": "d4b7e8c1a9f2b3e5"
+                    "public_key": "GqttiOGQoeAu67HpKMsQelc8lomE7YHJZN59rnUJIGM",
+                    "short_id": "41bbaf93a5e9ee"
                 }
             }
         },
         {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [52]",
+            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
             "type": "vless",
             "server": "188.114.99.137",
             "server_port": 2083,
@@ -179,7 +172,7 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM",
+                "path": "/?Telegram",
                 "headers": {
                     "Host": "site.check-looks.space"
                 }
