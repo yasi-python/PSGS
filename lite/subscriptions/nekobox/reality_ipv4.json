@@ -1,40 +1,18 @@
-//profile-title: base64:UFNHIHwgUkVBTElUWV9ET01BSU4=
-//profile-update-interval: 1
-//subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
-//support-url: https://t.me/yebekhe
-//profile-web-page-url: ithub.com/itsyebekhe/PSG
 {
     "dns": {
-        "final": "local-dns",
+        "independent_cache": true,
         "rules": [
             {
-                "action": "route",
-                "clash_mode": "Global",
-                "server": "proxy-dns",
-                "source_ip_cidr": [
-                    "172.19.0.0/30",
-                    "fdfe:dcba:9876::1/126"
-                ]
-            },
-            {
-                "action": "route",
-                "server": "proxy-dns",
-                "source_ip_cidr": [
-                    "172.19.0.0/30",
-                    "fdfe:dcba:9876::1/126"
-                ]
-            },
-            {
-                "action": "route",
-                "clash_mode": "Direct",
-                "server": "direct-dns"
-            },
-            {
-                "action": "route",
-                "rule_set": [
-                    "geosite-ir"
+                "domain": [
+                    "dns.google"
                 ],
-                "server": "direct-dns"
+                "server": "dns-direct"
+            },
+            {
+                "outbound": [
+                    "any"
+                ],
+                "server": "dns-direct"
             }
         ],
         "servers": [
@@ -54,36 +32,46 @@
                 "detour": "direct",
                 "tag": "direct-dns"
             }
-        ],
-        "strategy": "prefer_ipv4"
+        ]
+    },
+    "experimental": {
+        "cache_file": {
+            "enabled": true,
+            "path": "../cache/clash.db",
+            "store_fakeip": true
+        },
+        "clash_api": {
+            "external_controller": "127.0.0.1:9090",
+            "external_ui": "../files/yacd"
+        }
     },
     "inbounds": [
         {
-            "address": [
-                "172.19.0.1/30",
-                "fdfe:dcba:9876::1/126"
+            "domain_strategy": "",
+            "endpoint_independent_nat": true,
+            "inet4_address": [
+                "172.19.0.1/28"
             ],
-            "auto_route": true,
-            "endpoint_independent_nat": false,
             "mtu": 9000,
-            "platform": {
-                "http_proxy": {
-                    "enabled": true,
-                    "server": "127.0.0.1",
-                    "server_port": 2080
-                }
-            },
-            "stack": "system",
-            "strict_route": false,
+            "sniff": true,
+            "sniff_override_destination": false,
+            "stack": "mixed",
+            "tag": "tun-in",
             "type": "tun"
         },
         {
+            "domain_strategy": "",
             "listen": "127.0.0.1",
             "listen_port": 2080,
-            "type": "mixed",
-            "users": []
+            "sniff": true,
+            "sniff_override_destination": false,
+            "tag": "mixed-in",
+            "type": "mixed"
         }
     ],
+    "log": {
+        "level": "info"
+    },
     "outbounds": [
         {
             "outbounds": [
@@ -92,7 +80,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇷🇴 RO | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇺🇦 UA | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +93,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇷🇴 RO | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇺🇦 UA | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -112,6 +104,10 @@
         },
         {
             "tag": "direct",
+            "type": "direct"
+        },
+        {
+            "tag": "bypass",
             "type": "direct"
         },
         {
@@ -190,16 +186,16 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]",
+            "tag": "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [49]",
             "type": "vless",
-            "server": "s.tu3pars.ir",
-            "server_port": 42094,
-            "uuid": "83915f41-d3ae-4ce3-b6be-314e2929e551",
+            "server": "144.31.150.19",
+            "server_port": 443,
+            "uuid": "06285b43-b428-4512-9e49-715154406d4a",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "www.goo.gl",
+                "server_name": "fi-outgress.cdn.msemse.ru",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -207,84 +203,83 @@
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "GqttiOGQoeAu67HpKMsQelc8lomE7YHJZN59rnUJIGM",
-                    "short_id": "41bbaf93a5e9ee"
+                    "public_key": "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww",
+                    "short_id": "56cf3d9448b626bf"
+                }
+            }
+        },
+        {
+            "tag": "🇷🇴 RO | 🔒 VLESS | @NamiraConfigs [50]",
+            "type": "vless",
+            "server": "194.242.46.101",
+            "server_port": 443,
+            "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "buchacloud.msemse.ru",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "O9yxLy77NJhH6PTE3WpGepSfyHFrZ2lodsQ4hgJ6mWE",
+                    "short_id": "15a718e184b318cd"
+                }
+            }
+        },
+        {
+            "tag": "🇺🇦 UA | 🔒 VLESS | @NamiraConfigs [51]",
+            "type": "vless",
+            "server": "217.12.210.29",
+            "server_port": 443,
+            "uuid": "ea536de8-b654-44f4-b5f4-64f21d4c74a4",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.cloudflare.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "J9jGr8C3jYAzAhv1gdV_W5TVwgSKvIJxJYhzNqG4c0I",
+                    "short_id": "7c6ddbd9d5a814ad"
                 }
             }
         }
     ],
     "route": {
         "auto_detect_interface": true,
-        "final": "proxy",
-        "rule_set": [
-            {
-                "download_detour": "direct",
-                "format": "binary",
-                "tag": "geosite-ads",
-                "type": "remote",
-                "url": "https://raw.githubusercontent.com/itsyebekhe/meta-rules-dat-sing/main/geo/geosite/category-ads-all.srs"
-            },
-            {
-                "download_detour": "direct",
-                "format": "binary",
-                "tag": "geosite-private",
-                "type": "remote",
-                "url": "https://raw.githubusercontent.com/itsyebekhe/meta-rules-dat-sing/main/geo/geosite/private.srs"
-            },
-            {
-                "download_detour": "direct",
-                "format": "binary",
-                "tag": "geosite-ir",
-                "type": "remote",
-                "url": "https://raw.githubusercontent.com/itsyebekhe/meta-rules-dat-sing/main/geo/geosite/category-ir.srs"
-            },
-            {
-                "download_detour": "direct",
-                "format": "binary",
-                "tag": "geoip-private",
-                "type": "remote",
-                "url": "https://raw.githubusercontent.com/itsyebekhe/meta-rules-dat-sing/main/geo/geoip/private.srs"
-            },
-            {
-                "download_detour": "direct",
-                "format": "binary",
-                "tag": "geoip-ir",
-                "type": "remote",
-                "url": "https://raw.githubusercontent.com/itsyebekhe/meta-rules-dat-sing/main/geo/geoip/ir.srs"
-            }
-        ],
+        "rule_set": [],
         "rules": [
             {
-                "action": "sniff"
-            },
-            {
-                "action": "route",
-                "clash_mode": "Direct",
-                "outbound": "direct"
-            },
-            {
-                "action": "route",
-                "clash_mode": "Global",
-                "outbound": "proxy"
+                "action": "hijack-dns",
+                "port": [
+                    53
+                ]
             },
             {
                 "action": "hijack-dns",
-                "protocol": "dns"
-            },
-            {
-                "action": "route",
-                "outbound": "direct",
-                "rule_set": [
-                    "geoip-private",
-                    "geosite-private",
-                    "geosite-ir",
-                    "geoip-ir"
+                "protocol": [
+                    "dns"
                 ]
             },
             {
                 "action": "reject",
-                "rule_set": [
-                    "geosite-ads"
+                "ip_cidr": [
+                    "224.0.0.0/3",
+                    "ff00::/8"
+                ],
+                "source_ip_cidr": [
+                    "224.0.0.0/3",
+                    "ff00::/8"
                 ]
             }
         ]

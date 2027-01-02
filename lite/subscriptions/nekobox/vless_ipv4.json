@@ -80,7 +80,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇨🇭 CH | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇷🇴 RO | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇺🇦 UA | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -91,7 +93,9 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇨🇭 CH | 🔒 VLESS | @NamiraConfigs [49]"
+                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [49]",
+                "🇷🇴 RO | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇺🇦 UA | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -182,27 +186,71 @@
             }
         },
         {
-            "tag": "🇨🇭 CH | 🔒 VLESS | @NamiraConfigs [49]",
+            "tag": "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [49]",
             "type": "vless",
-            "server": "185.18.250.2",
+            "server": "144.31.150.19",
             "server_port": 443,
-            "uuid": "1058c340-5e14-45ff-bd10-ebd64a225be2",
-            "flow": "",
+            "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+            "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "185.18.250.2",
+                "server_name": "fi-outgress.cdn.msemse.ru",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
                     "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww",
+                    "short_id": "56cf3d9448b626bf"
                 }
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/",
-                "headers": {
-                    "Host": "185.18.250.2"
+            }
+        },
+        {
+            "tag": "🇷🇴 RO | 🔒 VLESS | @NamiraConfigs [50]",
+            "type": "vless",
+            "server": "194.242.46.101",
+            "server_port": 443,
+            "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "buchacloud.msemse.ru",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "O9yxLy77NJhH6PTE3WpGepSfyHFrZ2lodsQ4hgJ6mWE",
+                    "short_id": "15a718e184b318cd"
+                }
+            }
+        },
+        {
+            "tag": "🇺🇦 UA | 🔒 VLESS | @NamiraConfigs [51]",
+            "type": "vless",
+            "server": "217.12.210.29",
+            "server_port": 443,
+            "uuid": "ea536de8-b654-44f4-b5f4-64f21d4c74a4",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.cloudflare.com",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "J9jGr8C3jYAzAhv1gdV_W5TVwgSKvIJxJYhzNqG4c0I",
+                    "short_id": "7c6ddbd9d5a814ad"
                 }
             }
         }
