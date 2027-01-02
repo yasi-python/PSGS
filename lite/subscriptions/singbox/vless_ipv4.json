@@ -92,7 +92,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇨🇭 CH | 🔒 VLESS | @NamiraConfigs [49]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -103,7 +103,7 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]"
+                "🇨🇭 CH | 🔒 VLESS | @NamiraConfigs [49]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -190,16 +190,16 @@
             }
         },
         {
-            "tag": "🚩 CF | 🔒 VLESS | @NamiraConfigs [51]",
+            "tag": "🇨🇭 CH | 🔒 VLESS | @NamiraConfigs [49]",
             "type": "vless",
-            "server": "188.114.99.137",
-            "server_port": 2083,
-            "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+            "server": "185.18.250.2",
+            "server_port": 443,
+            "uuid": "1058c340-5e14-45ff-bd10-ebd64a225be2",
             "flow": "",
             "packet_encoding": "xudp",
             "tls": {
                 "enabled": true,
-                "server_name": "site.check-looks.space",
+                "server_name": "185.18.250.2",
                 "insecure": true,
                 "utls": {
                     "enabled": true,
@@ -208,9 +208,9 @@
             },
             "transport": {
                 "type": "ws",
-                "path": "/?Telegram",
+                "path": "/",
                 "headers": {
-                    "Host": "site.check-looks.space"
+                    "Host": "185.18.250.2"
                 }
             }
         }

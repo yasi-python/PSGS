@@ -80,10 +80,11 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [38]",
-                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [47]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]"
+                "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [37]",
+                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [39]",
+                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [48]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "proxy",
             "type": "selector"
@@ -94,10 +95,11 @@
                 "همکاری_ملی",
                 "جاویدشاه",
                 "KingRezaPahlavi",
-                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [38]",
-                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [47]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]",
-                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]"
+                "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [37]",
+                "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [39]",
+                "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [48]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
+                "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]"
             ],
             "tag": "auto",
             "tolerance": 50,
@@ -188,7 +190,30 @@
             }
         },
         {
-            "tag": "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [38]",
+            "tag": "🇪🇪 EE | 🔒 VLESS | @NamiraConfigs [37]",
+            "type": "vless",
+            "server": "ee2.pullaroid.top",
+            "server_port": 443,
+            "uuid": "d196f776-6375-4f4e-ba3f-eed73c7e724c",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "tls": {
+                "enabled": true,
+                "server_name": "ee2.pullaroid.top",
+                "insecure": true,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "N3wqARDb5xb7RmkkkXQuz66yQYx8LmBnN4d4aZ9Yql0",
+                    "short_id": "c4acd4b04f00dc7f"
+                }
+            }
+        },
+        {
+            "tag": "🇫🇷 FR | 🔒 VLESS | @NamiraConfigs [39]",
             "type": "vless",
             "server": "leviko-fr2477.shopingggg.ir",
             "server_port": 52014,
@@ -211,7 +236,7 @@
             }
         },
         {
-            "tag": "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [47]",
+            "tag": "🇫🇮 FI | 🔒 VLESS | @NamiraConfigs [48]",
             "type": "vless",
             "server": "fi-outgress.cdn.msemse.ru",
             "server_port": 443,
@@ -234,7 +259,7 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [49]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
             "type": "vless",
             "server": "host.taghvimtime.ir",
             "server_port": 8443,
@@ -252,7 +277,7 @@
             }
         },
         {
-            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [50]",
+            "tag": "🇩🇪 DE | 🔒 VLESS | @NamiraConfigs [51]",
             "type": "vless",
             "server": "s.tu3pars.ir",
             "server_port": 42094,
